@@ -15,7 +15,7 @@
     <link href="/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
-    <link href="/css/landing-page.css?v=20260503" rel="stylesheet">
+    <link href="/css/landing-page.css?v=20260529" rel="stylesheet">
 
     <!-- Custom Fonts -->
     <link href="/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -91,6 +91,82 @@
 
 	<a  name="services"></a>
 
+    <div class="content-section-a featured-project-section">
+
+        <div class="container">
+            <div class="project-case-study">
+                <div class="project-case-header">
+                    <p class="card-kicker">Featured Personal Project</p>
+                    <h2><a target="_blank" href="https://sixdegreestojoerogan.com">Six Degrees to Joe Rogan</a></h2>
+                    <p class="lead">
+                        I built an interactive podcast network analysis website that lets people explore how podcasts,
+                        hosts, and guests are connected. The project started as a playful "six degrees" idea and grew
+                        into a full data product spanning ingestion, LLM extraction, entity resolution, graph analytics,
+                        machine learning, automation, visualization, UX design, and production deployment.
+                    </p>
+                    <p class="project-actions">
+                        <a target="_blank" href="https://sixdegreestojoerogan.com" class="btn btn-primary btn-lg">
+                            <i class="fa fa-external-link fa-fw"></i> Visit the site
+                        </a>
+                    </p>
+                </div>
+
+                <div class="project-detail-grid">
+                    <article class="project-detail-card">
+                        <h3>Data and LLM Workflows</h3>
+                        <p>
+                            The system ingests podcast feeds and chart data, preserves raw snapshots, parses episode
+                            metadata, and uses a multi-stage OpenAI Batch API workflow to extract likely guest names
+                            from messy titles and descriptions.
+                        </p>
+                    </article>
+                    <article class="project-detail-card">
+                        <h3>Entity Resolution</h3>
+                        <p>
+                            Raw guest names are normalized into canonical people using aliases, observations, candidate
+                            pairs, matching scores, and reviewable metadata so the graph is built on cleaner identities
+                            instead of one-off text strings.
+                        </p>
+                    </article>
+                    <article class="project-detail-card">
+                        <h3>Graph Analytics</h3>
+                        <p>
+                            The app builds host/guest and podcast-similarity graphs, calculates centrality and evolution
+                            metrics with NetworkX, and powers shortest-path searches, rankings, network maps, overlap
+                            analysis, and recommendation surfaces.
+                        </p>
+                    </article>
+                    <article class="project-detail-card">
+                        <h3>ML Predictions</h3>
+                        <p>
+                            I trained experimental models to predict plausible future podcast-guest links using temporal
+                            train/test windows, graph structure, category compatibility, recency, repeat behavior, and
+                            activity features.
+                        </p>
+                    </article>
+                    <article class="project-detail-card">
+                        <h3>Product and UX</h3>
+                        <p>
+                            The site turns a complex graph/ML system into browsable features: Six Degrees path search,
+                            maps, recommendations, rankings, podcast and person pages, methodology notes, and caveated
+                            prediction views.
+                        </p>
+                    </article>
+                    <article class="project-detail-card">
+                        <h3>Automation and Deployment</h3>
+                        <p>
+                            A weekly production pipeline scrapes new data, reruns extraction and entity resolution,
+                            refreshes graph metrics, regenerates plots, scores predictions, audits new links, and reports
+                            pipeline status.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </div>
+        <!-- /.container -->
+
+    </div>
+    <!-- /.content-section-a -->
 
     <div class="content-section-b">
 
@@ -254,29 +330,6 @@
 
         <div class="container">
 
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a href="http://www.sixdegreestojoerogan.com">Six Degrees to Joe Rogan</a></h2>
-                    <p class="lead">This is a study of the interconnected network of podcast hosts and guests, named for Joe Rogan, who is particularly central in the network, given that he has released over a thousand episodes with interviews with people from all walks of life. This website can be used as a podcast discovery tool where you can see all the guests of various podcasts, and all the podcasts that each guest has been on. You can also explore the various connections between podcast, hence the <a href="https://en.wikipedia.org/wiki/Six_degrees_of_separation">"Six Degrees"</a>. There are more indepth explorations into this dataset explored in the <a href="http://www.sixdegreestojoerogan.com/advanced/">Advanced</a> section.</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6"><br><br>
-                    <a href="http://www.sixdegreestojoerogan.com"><img class="img-responsive img-thumbnail" width="275" src="/img/icons8-mind-map-100.png" alt="network icon"></a>
-                </div>
-            </div>
-
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-    <div class="content-section-b">
-
-        <div class="container">
-
 <!--             <div class="row">
                 <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
                     <hr class="section-heading-spacer">
@@ -306,9 +359,9 @@
         <!-- /.container -->
 
     </div>
-    <!-- /.content-section-b -->
+    <!-- /.content-section-a -->
 
-    <div class="content-section-a">
+    <div class="content-section-b">
 
         <div class="container">
             <div class="row">
@@ -327,7 +380,7 @@
         <!-- /.container -->
 
     </div>
-    <!-- /.content-section-a -->
+    <!-- /.content-section-b -->
 
 	<a  name="contact"></a>
     <div class="banner">

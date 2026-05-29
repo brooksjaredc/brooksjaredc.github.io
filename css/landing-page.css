@@ -1169,6 +1169,7 @@ html {
 .feature-card,
 .signal-card,
 .project-card,
+.project-detail-card,
 .case-card,
 .experience-metrics div,
 .company-logo-link,
@@ -1185,6 +1186,7 @@ html {
 .feature-card:hover,
 .signal-card:hover,
 .project-card:hover,
+.project-detail-card:hover,
 .case-card:hover,
 .experience-metrics div:hover {
     border-color: rgba(31, 122, 140, 0.22);
@@ -1204,6 +1206,84 @@ html {
 .feature-media.prove-mark img {
     width: 160px;
     height: 160px;
+}
+
+.feature-media.project-mark img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.external-project-link {
+    margin-left: 18px;
+}
+
+.project-case-study {
+    padding: 34px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+}
+
+.project-case-header {
+    max-width: 920px;
+    margin-bottom: 28px;
+}
+
+.project-case-header h2 {
+    margin: 0 0 18px;
+    font-size: 42px;
+    line-height: 1.1;
+}
+
+.project-case-header .lead {
+    max-width: 900px;
+}
+
+.project-actions {
+    margin: 24px 0 0;
+}
+
+.project-actions .btn {
+    border: 0;
+    border-radius: 8px;
+    font-weight: 900;
+}
+
+.project-actions .btn-primary {
+    background: var(--brand);
+}
+
+.project-actions .btn-primary:hover,
+.project-actions .btn-primary:focus {
+    background: var(--brand-dark);
+}
+
+.project-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.project-detail-card {
+    padding: 24px;
+    background: var(--surface);
+}
+
+.project-detail-card h3 {
+    margin: 0 0 12px;
+    color: var(--ink);
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.project-detail-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
 }
 
 .case-card-wide,
@@ -1261,7 +1341,8 @@ html {
     }
 
     .experience-metrics,
-    .case-study-grid {
+    .case-study-grid,
+    .project-detail-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -1310,7 +1391,8 @@ html {
     }
 
     .experience-metrics,
-    .case-study-grid {
+    .case-study-grid,
+    .project-detail-grid {
         grid-template-columns: 1fr;
     }
 
@@ -1324,6 +1406,19 @@ html {
 
     .case-card {
         padding: 22px;
+    }
+
+    .project-case-study {
+        padding: 22px;
+    }
+
+    .project-case-header h2 {
+        font-size: 32px;
+    }
+
+    .external-project-link {
+        display: block;
+        margin-left: 0;
     }
 }
 
