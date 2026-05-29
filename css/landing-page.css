@@ -1253,11 +1253,13 @@ html {
 
 .project-actions .btn-primary {
     background: var(--brand);
+    color: #ffffff;
 }
 
 .project-actions .btn-primary:hover,
 .project-actions .btn-primary:focus {
     background: var(--brand-dark);
+    color: #ffffff;
 }
 
 .project-detail-grid {
@@ -1284,6 +1286,18 @@ html {
     font-size: 16px;
     font-weight: 400;
     line-height: 1.6;
+}
+
+.legacy-projects-header {
+    max-width: 760px;
+    margin: 0 0 34px;
+}
+
+.legacy-projects-header h2 {
+    margin: 0;
+    color: var(--ink);
+    font-size: 36px;
+    line-height: 1.14;
 }
 
 .case-card-wide,
@@ -1414,6 +1428,10 @@ html {
 
     .project-case-header h2 {
         font-size: 32px;
+    }
+
+    .legacy-projects-header h2 {
+        font-size: 30px;
     }
 
     .external-project-link {
