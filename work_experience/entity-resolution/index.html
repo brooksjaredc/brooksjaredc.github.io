@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Property owner matching | Jared Brooks</title>
+  <meta name="description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at Abodemine.">
+  <link rel="canonical" href="https://brooksjaredc.github.io/work_experience/entity-resolution/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brooksjaredc.github.io/work_experience/entity-resolution/">
+  <meta property="og:title" content="Property owner matching | Jared Brooks">
+  <meta property="og:description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at Abodemine.">
+  <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
+  <meta property="og:image:alt" content="Jared Brooks">
+  <link rel="icon" href="/img/jb.png">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <link rel="stylesheet" href="graph.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/">Jared Brooks</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/work_experience/" aria-current="location">Experience</a>
+    <a href="/projects/">Projects</a>
+    <a href="/research/">Research</a>
+    <a href="/personal/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <a class="pdf" href="/resume/jared_brooks_resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<article class="story">
+  <p class="label">Abodemine · Entity resolution</p>
+  <h1>How one false match can join two property portfolios</h1>
+  <p class="intro">I launched a nationwide system in dbt to match property owners across real estate transactions. I corrected a false merge that had grouped unrelated records together. The tricky part of this kind of error is how far it can spread.</p>
+
+  <h2>When a match spreads</h2>
+  <p>Imagine two people named Jordan Lee. Each owns several properties. A matching system has correctly linked each person’s records, but one pair of records looks similar enough to connect the two groups.</p>
+  <figure class="ownership">
+    <figcaption class="label">Fictional example · Seven property records</figcaption>
+    <input type="checkbox" id="bridge" aria-controls="result" checked>
+    <label for="bridge">Include the mistaken match</label>
+    <svg viewBox="0 0 360 156" aria-hidden="true">
+      <path class="links" d="M35 34 L102 78 L35 122 M255 78 L322 38 M255 78 L246 22 M255 78 L301 130"/>
+      <path class="bridge" d="M102 78 H255"/>
+      <g class="records">
+        <circle cx="35" cy="34" r="17"/><circle cx="102" cy="78" r="17"/><circle cx="35" cy="122" r="17"/>
+        <circle cx="255" cy="78" r="17"/><circle cx="322" cy="38" r="17"/><circle cx="246" cy="22" r="17"/><circle cx="301" cy="130" r="17"/>
+      </g>
+      <g class="names">
+        <text x="35" y="40">A1</text><text x="102" y="84">A2</text><text x="35" y="128">A3</text>
+        <text x="255" y="84">B1</text><text x="322" y="44">B2</text><text x="246" y="28">B3</text><text x="301" y="136">B4</text>
+      </g>
+    </svg>
+    <div id="result" aria-live="polite">
+      <span class="joined"><strong>One group of seven.</strong> The mistaken link between A2 and B1 makes every A record appear to share an owner with every B record.</span>
+      <span class="apart"><strong>Two groups, one with three records and one with four.</strong> Removing the link between A2 and B1 restores the two separate ownership histories.</span>
+    </div>
+  </figure>
+  <p>In this example, the system treats any records connected by a path as belonging to the same owner. One bad link creates twelve incorrect pairings across the two groups. That’s why it’s worth checking the size and composition of the resulting groups alongside the accuracy of individual matches.</p>
+
+  <h2>Connecting LLCs without conflating them</h2>
+  <p>Two LLCs can share an owner and still be distinct legal entities. For the investor identity graph I built at Abodemine, the goal was to represent that relationship while keeping the companies separate.</p>
+  <p>I used noisy-OR scoring to combine evidence for a common owner. The distinction matters when several weak signals point in the same direction. They can strengthen a proposed link, but repeated copies of the same evidence can make it look more convincing than it is.</p>
+
+  <h2>Keeping client IDs stable</h2>
+  <p>A better match can change the graph from one release to the next. A client who saved an investor ID still needs to be able to use it. I served the graph results through ClickHouse and preserved client-facing identifiers across releases.</p>
+  <p><a href="/work_experience/#abodemine">More of my work at Abodemine</a></p>
+</article>
+</main>
+<footer class="wrap foot">
+  <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
+  <a href="https://github.com/brooksjaredc">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
+  <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
+</footer>
+</body>
+</html>

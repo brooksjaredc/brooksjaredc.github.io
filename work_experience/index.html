@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Experience | Jared Brooks</title>
-  <meta name="description" content="My work on property records at Abodemine and fraud detection, identity verification and machine learning infrastructure at Prove.">
+  <meta name="description" content="Entity resolution for property owners, lenders and agents at Abodemine, plus fraud detection and identity verification at Prove.">
   <link rel="canonical" href="https://brooksjaredc.github.io/work_experience/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://brooksjaredc.github.io/work_experience/">
   <meta property="og:title" content="Experience | Jared Brooks">
-  <meta property="og:description" content="My work on property records at Abodemine and fraud detection, identity verification and machine learning infrastructure at Prove.">
+  <meta property="og:description" content="Entity resolution for property owners, lenders and agents at Abodemine, plus fraud detection and identity verification at Prove.">
   <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
   <meta property="og:image:alt" content="Jared Brooks">
   <link rel="icon" href="/img/jb.png">
@@ -31,18 +31,22 @@
 <main id="main">
 <article class="story">
     <p class="label">Professional experience</p>
-    <h1>Building ML systems for property and identity data</h1>
-    <p class="intro">I work on decisions that depend on incomplete evidence. Do these records belong to the same owner? Does this customer need another identity check? I build the models behind those decisions and the tools teams use to evaluate them.</p>
+    <h1>Entity resolution and identity verification</h1>
+    <p class="intro">At Abodemine, I build systems that identify the same owners, lenders and agents across real estate transactions. At Prove, I built models to decide when a customer should face an extra identity check at signup.</p>
 
     <section id="abodemine">
         <p class="label">November 2025 – Present</p>
         <h2>Staff Data Scientist at Abodemine</h2>
 
-        <h3>Matching real estate records</h3>
-        <p>I designed a system to identify records that refer to the same entity across real estate transactions. A key challenge in this work is distinguishing small differences in how a name is recorded from evidence that two records describe different people. I also built monitoring tools to detect changes in model behavior over time.</p>
+        <h3>Resolving property ownership nationwide</h3>
+        <p>I launched a nationwide property-owner matching system in dbt and corrected a false match that had grouped unrelated records together. I also built an investor identity graph to link LLCs to common owners while keeping the identifiers clients use stable across releases.</p>
+        <p><a href="/work_experience/entity-resolution/">See how one false match can connect two groups of records</a></p>
 
-        <h3 id="mortgages">Interpreting mortgage spreadsheets</h3>
-        <p>When clients evaluate mortgage portfolios, their spreadsheets often use different names and conventions for the same loan terms. I built a system that uses a language model to suggest which standard field each column represents. I wrote rules to normalize values and validate the suggested matches, then built an evaluation pipeline that lets us learn from client corrections.</p>
+        <h3>Building a shared workflow for matching models</h3>
+        <p>I built lender matching from scratch with Apache Airflow and brought model training for owners, lenders and agents into a shared BigQuery ML workflow. It uses active learning to select examples for review, checks precision and recall before release, and supports rolling back a model. I integrated model registration with Vertex AI.</p>
+
+        <h3 id="mortgages">Mapping mortgage data</h3>
+        <p>I also built a system that combines language model suggestions, validation rules and client feedback to match spreadsheet columns to standard loan fields.</p>
     </section>
 
     <section id="prove">

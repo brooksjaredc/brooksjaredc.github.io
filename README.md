@@ -15,7 +15,7 @@ Open [the local preview](http://127.0.0.1:8774/). The checker covers local HTML 
 
 - `css/portfolio.css` provides the shared layout. Navigation is static HTML on each page.
 - `index.html` introduces selected work. Preserve the experience, ai-work and research anchors.
-- `work_experience/` contains the career narrative and the Risk Score case. Keep the synthetic example’s initial HTML values in sync with its script.
+- `work_experience/` contains the career narrative and the entity resolution and Risk Score cases. Keep the synthetic example’s initial HTML values in sync with its script.
 - `projects/` contains the fictional podcast graph, stellar video and project archive. Test both states of the guest checkbox, the archive and video playback.
 - `research/` contains publication summaries. Keep the original myCarousel IDs so old links still open the corresponding paper.
 - `personal/` and `contact/` hold the biography and contact options.

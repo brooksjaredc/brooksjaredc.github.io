@@ -1,0 +1,13 @@
+.ownership { padding: clamp(16px,4vw,30px); background: var(--ink); color: white; border-radius: 12px }
+.ownership figcaption { color: var(--light); margin: 0 0 14px }
+.ownership input { accent-color: var(--light); width: 20px; height: 20px; margin: 0 6px 0 0; vertical-align: middle }
+.ownership label { cursor: pointer; font-size: 16px }
+.ownership svg { display: block; width: 100%; max-width: 510px; margin: 18px auto }
+.links { stroke: var(--light); stroke-width: 3; fill: none }
+.bridge { stroke: #ffc785; stroke-width: 4; stroke-dasharray: 8 5 }
+.records { fill: var(--light) }
+.names { fill: var(--ink); font: bold 17px Arial, sans-serif; text-anchor: middle }
+#result { font-size: 16px; line-height: 1.5 }
+#bridge:checked ~ #result .apart,
+#bridge:not(:checked) ~ #result .joined,
+#bridge:not(:checked) ~ svg .bridge { display: none }
