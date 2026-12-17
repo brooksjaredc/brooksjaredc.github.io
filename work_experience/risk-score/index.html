@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Risk Score | Jared Brooks</title>
+  <meta name="description" content="How I proposed a fraud detection product at Prove. Try a review threshold on synthetic signup data.">
+  <link rel="icon" href="/img/jb.png">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/">Jared Brooks</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/work_experience/">Experience</a>
+    <a href="/projects/">Projects</a>
+    <a href="/research/">Research</a>
+    <a href="/personal/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <a class="pdf" href="/resume/jared_brooks_resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<article class="story">
+  <p class="label">Prove · Risk Score</p>
+  <h1>Which signups need a second look?</h1>
+  <p class="intro">I proposed and built a fraud scoring product at Prove. The challenge was catching fraudulent signups while keeping extra verification steps to a minimum for legitimate customers.</p>
+
+  <h2>Making the case for a new product</h2>
+  <p>During my time at Prove, I progressed from Data Analyst to Senior Data Scientist. Risk Score began as a project I took on independently. I combined signals collected during onboarding and trained an XGBoost model to score each signup for fraud risk.</p>
+  <p>I pitched the idea to successive levels of management, all the way to the CTO. The CTO approved Risk Score and two additional machine learning products.</p>
+
+  <h2>Choosing when to intervene</h2>
+  <p>A score gives you a way to rank signups. To decide who gets an extra check, you also need a cutoff. Lowering it can flag more fraud, but it can also send legitimate customers through extra verification.</p>
+
+  <section class="risk-demo" aria-labelledby="risk-heading">
+    <h3 id="risk-heading">Try a review policy</h3>
+    <p><strong>Synthetic example.</strong> These 100 fictional signups include 20 fraudulent ones to make the tradeoff easy to see. The scores and results are illustrative and independent of Prove’s data.</p>
+    <div id="risk-controls" hidden>
+      <label for="risk-cutoff">Review scores at or above <span aria-hidden="true" id="risk-value">70</span></label>
+      <input id="risk-cutoff" type="range" min="0" max="100" step="1" value="70" aria-describedby="risk-hint">
+      <div class="risk-scale" aria-hidden="true"><span>0 · More reviews</span><span>100 · Fewer reviews</span></div>
+      <p id="risk-hint">Try lowering the cutoff from 70 to 50. How many more legitimate signups face an extra check?</p>
+    </div>
+    <noscript><p>At a cutoff of 70, every signup scoring 70 or higher goes to review.</p></noscript>
+    <div role="status" aria-atomic="true">
+      <div class="risk-stat">Fraud flagged <strong id="risk-fraud">12 of 20 · 60%</strong></div>
+      <div class="risk-track" aria-hidden="true"><span id="risk-fraud-bar"></span></div>
+      <div class="risk-stat">All signups reviewed <strong id="risk-total">16 of 100 · 16%</strong></div>
+      <div class="risk-track" aria-hidden="true"><span id="risk-total-bar"></span></div>
+      <p id="risk-summary">4 legitimate signups face an extra check. 8 fraudulent signups pass without review.</p>
+    </div>
+  </section>
+
+  <h2>What I’d check before choosing a cutoff</h2>
+  <p>In this example, moving from 70 to 50 flags four more fraudulent signups and adds twelve checks for legitimate customers. Whether that trade is worthwhile depends on the losses an extra check can prevent and how often a customer abandons signup when asked for one.</p>
+  <p>I’d compare candidate cutoffs on a later period of labeled data and check whether the tradeoff holds across customer groups. I’d also track how many flags lead to confirmed fraud. Flagging a signup is only the first step toward preventing a loss.</p>
+  <p><a href="/work_experience/">Back to experience</a></p>
+  <script src="/work_experience/risk-score/demo.js" defer></script>
+</article>
+</main>
+<footer class="wrap foot">
+  <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
+  <a href="https://github.com/brooksjaredc">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
+  <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
+</footer>
+</body>
+</html>
