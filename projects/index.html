@@ -26,6 +26,7 @@
     <p class="label">Independent projects</p>
     <h1>Mapping the podcast universe</h1>
     <p class="intro">How many introductions separate your favorite podcast host from Joe Rogan? I built Six Degrees to Joe Rogan to trace those connections through guest appearances.</p>
+    <p>The original app is offline. Try merging two guest names below to see how the shortest path between shows changes.</p>
 
     <figure class="network">
       <figcaption class="label">Fictional network · Three podcasts</figcaption>
@@ -59,7 +60,7 @@
 
     <section id="podcasts">
         <h2>From episode descriptions to a network</h2>
-        <p>Two podcasts can share a guest without ever mentioning each other. I built a Django and PostgreSQL application that lets listeners follow those connections, compare shows and discover new ones.</p>
+        <p>Two podcasts can share a guest without ever mentioning each other. I built a Django and PostgreSQL application that let listeners follow those connections, compare shows and discover new ones.</p>
 
         <h3>Deciding when two names refer to one guest</h3>
         <p>A nickname can split one guest into two people. A shared name can create a shortcut between unrelated shows. Either mistake can change the shortest path through the network.</p>
@@ -69,7 +70,7 @@
         <p>Can the network suggest who might appear next? I trained experimental models using past appearances, category overlap and activity patterns. I split episodes by date so I could test predictions on later appearances.</p>
 
         <h3>Keeping the graph current</h3>
-        <p>I automated a weekly update that collects episodes, resolves new names, recomputes graph metrics and scores predictions. The pipeline also audits new connections and reports its status.</p>
+        <p>I built a weekly pipeline that collected episodes, resolved new names, recomputed graph metrics and scored predictions. It also audited new connections and reported its status.</p>
     </section>
 
     <section id="stellar-evolution">
