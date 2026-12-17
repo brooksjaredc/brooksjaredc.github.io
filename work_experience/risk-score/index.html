@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Risk Score | Jared Brooks</title>
   <meta name="description" content="How I proposed a fraud detection product at Prove. Try a review threshold on synthetic signup data.">
+  <link rel="canonical" href="https://brooksjaredc.github.io/work_experience/risk-score/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brooksjaredc.github.io/work_experience/risk-score/">
+  <meta property="og:title" content="Risk Score | Jared Brooks">
+  <meta property="og:description" content="How I proposed a fraud detection product at Prove. Try a review threshold on synthetic signup data.">
+  <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
+  <meta property="og:image:alt" content="Jared Brooks">
   <link rel="icon" href="/img/jb.png">
   <link rel="stylesheet" href="/css/portfolio.css">
   <link rel="stylesheet" href="demo.css">
@@ -48,7 +55,9 @@
     <div role="status" aria-atomic="true">
       <div class="risk-stat">Fraud flagged <strong id="risk-fraud">12 of 20 · 60%</strong></div>
       <div class="risk-track" aria-hidden="true"><span id="risk-fraud-bar"></span></div>
-      <div class="risk-stat">All signups reviewed <strong id="risk-total">16 of 100 · 16%</strong></div>
+      <div class="risk-stat">Legitimate signups flagged <strong id="risk-legitimate">4 of 80 · 5%</strong></div>
+      <div class="risk-track" aria-hidden="true"><span id="risk-legitimate-bar"></span></div>
+      <div class="risk-stat">Overall review rate <strong id="risk-total">16 of 100 · 16%</strong></div>
       <div class="risk-track" aria-hidden="true"><span id="risk-total-bar"></span></div>
       <p id="risk-summary">4 legitimate signups face an extra check. 8 fraudulent signups pass without review.</p>
     </div>

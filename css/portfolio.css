@@ -32,9 +32,9 @@ h3 { font-size: clamp(23px,2.1vw,30px); letter-spacing: -.025em; line-height: 1.
 .hero h1 { font-size: clamp(48px,5.7vw,82px); margin: 12px 0 18px; letter-spacing: -.055em }
 .hero h1 span { font-weight: 400; color: #d1e6e3 }
 .summary { font-size: clamp(18px,1.55vw,22px); max-width: min(60%, 610px); color: #e0edec; line-height: 1.5 }
-.summary em { font-family: Georgia, serif; font-size: 1.06em }
 .portrait { position: absolute; width: min(26%, 282px); right: 4%; top: 50%; transform: translateY(-50%); z-index: -1 }
-.portrait img { width: 100%; height: auto; border-radius: 50%; display: block; border: 4px solid #ffffff2e }
+.portrait-frame { aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 4px solid #ffffff2e }
+.portrait img { width: 144%; height: auto; display: block; transform: translate(-17%, -15%) }
 .portrait::before,.portrait::after { content: ""; position: absolute; inset: -14% -52%; border-radius: 50%; border: 1px solid #a6e5d142; transform: rotate(-28deg); z-index: -1 }
 .portrait::after { inset: -34% -32%; transform: rotate(44deg); border-color: #a6e5d12e; background: radial-gradient(circle at 50% 0, var(--light) 4px, transparent 5px) }
 .actions { margin-top: 28px }
@@ -61,6 +61,7 @@ h3 { font-size: clamp(23px,2.1vw,30px); letter-spacing: -.025em; line-height: 1.
 .story section { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--rule) }
 .story section h2:first-child,.story .label + h2 { margin-top: 10px }
 @media(max-width: 900px) {
+  .mast { gap: 12px }
   .nav { gap: 18px }
   .work article { display: block }
   .work .label { padding: 0 0 12px }
@@ -113,6 +114,9 @@ figcaption { color: var(--muted); font-size: 16px; line-height: 1.5; margin-top:
 .network figcaption { margin: 0; color: var(--light) }
 .network svg { display: block; width: 100%; max-width: 540px; margin: 6px auto 12px }
 .network text { fill: currentColor; font: 600 17px "Helvetica Neue", Arial, sans-serif; text-anchor: middle }
+@media(max-width: 390px) {
+  .network text { font-size: 20px }
+}
 .network path { fill: none; stroke: #789493; stroke-width: 2 }
 .network rect { fill: #204851; stroke: #cce7e3 }
 .network circle { fill: #ffc785 }

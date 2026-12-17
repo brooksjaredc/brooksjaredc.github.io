@@ -25,6 +25,7 @@
     const missed = fraud.length - flagged;
     el('value').textContent = threshold;
     showRate('fraud', flagged, fraud.length);
+    showRate('legitimate', extra, legitimate.length);
     showRate('total', flagged + extra, fraud.length + legitimate.length);
     el('summary').textContent =
       extra + ' legitimate ' + (extra === 1 ? 'signup faces' : 'signups face') +

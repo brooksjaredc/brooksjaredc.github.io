@@ -37,5 +37,6 @@
 }
 .risk-demo .risk-track span { display: block; height: 100%; background: #00685f; }
 .risk-demo #risk-fraud-bar { width: 60%; }
+.risk-demo #risk-legitimate-bar { width: 5%; background: #9a531c; }
 .risk-demo #risk-total-bar { width: 16%; background: #102e35; }
 .risk-demo #risk-summary { margin: 1.5rem 0 0; }

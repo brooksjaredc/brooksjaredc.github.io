@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Experience | Jared Brooks</title>
   <meta name="description" content="My work on property records at Abodemine and fraud detection, identity verification and machine learning infrastructure at Prove.">
+  <link rel="canonical" href="https://brooksjaredc.github.io/work_experience/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brooksjaredc.github.io/work_experience/">
+  <meta property="og:title" content="Experience | Jared Brooks">
+  <meta property="og:description" content="My work on property records at Abodemine and fraud detection, identity verification and machine learning infrastructure at Prove.">
+  <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
+  <meta property="og:image:alt" content="Jared Brooks">
   <link rel="icon" href="/img/jb.png">
   <link rel="stylesheet" href="/css/portfolio.css">
 </head>
@@ -34,8 +41,8 @@
         <h3>Matching real estate records</h3>
         <p>I designed a system to identify records that refer to the same entity across real estate transactions. A key challenge in this work is distinguishing small differences in how a name is recorded from evidence that two records describe different people. I also built monitoring tools to detect changes in model behavior over time.</p>
 
-        <h3>Interpreting mortgage spreadsheets</h3>
-        <p>When clients evaluate mortgage portfolios, their spreadsheets often use different names and conventions for the same loan terms. I designed a system that combines language model suggestions with explicit rules to map incoming columns to a common schema. I also built the evaluation pipeline and a feedback loop that captures client corrections.</p>
+        <h3 id="mortgages">Interpreting mortgage spreadsheets</h3>
+        <p>When clients evaluate mortgage portfolios, their spreadsheets often use different names and conventions for the same loan terms. I built a system that uses a language model to suggest which standard field each column represents. I wrote rules to normalize values and validate the suggested matches, then built an evaluation pipeline that lets us learn from client corrections.</p>
     </section>
 
     <section id="prove">
