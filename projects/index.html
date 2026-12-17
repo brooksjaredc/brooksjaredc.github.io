@@ -1,462 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <link rel="icon" type="image/png" href="/img/jb.png?v=2" />
-    <title>Jared Brooks: Projects</title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="/css/landing-page.css?v=20260529" rel="stylesheet">
-
-    <!-- Custom Fonts -->
-    <link href="/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css">
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Jared Brooks</title>
+  <meta name="description" content="How I built a podcast network from episode descriptions, tested guest predictions and visualized a star’s life cycle.">
+  <link rel="icon" href="/img/jb.png">
+  <link rel="stylesheet" href="/css/portfolio.css">
 </head>
-
-<body class="site-page">
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top topnav" role="navigation">
-        <div class="container topnav">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#site-navigation">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand topnav" href="/">Jared Brooks</a>
-            </div>
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="site-navigation">
-                <ul class="nav navbar-nav navbar-right">
-                    <li><a href="/work_experience">Experience</a></li>
-                    <li><a href="/#ai-work">AI Work</a></li>
-                    <li><a href="/research">Research</a></li>
-                    <li class="active"><a href="/projects">Projects</a></li>
-                    <li><a href="/personal">Personal</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container -->
-    </nav>
-
-    <div class="banner banner-top">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <h2>My Data Science Projects</h2>
-                </div>
-                <div class="col-lg-6">
-                    <ul class="list-inline banner-social-buttons">
-                        <li>
-                            <a href="/resume/jared_brooks_resume.pdf" class="btn btn-default btn-lg"><i class="fa fa-file-pdf-o fa-fw"></i> <span class="network-name">Resume</span></a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/brooksjaredc" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">Github</span></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/brooksjaredc" class="btn btn-default btn-lg"><i class="fa fa-linkedin fa-fw"></i> <span class="network-name">Linkedin</span></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <!-- /.container -->
-    </div>
-    <!-- /.banner -->
-
-
-    <!-- Page Content -->
-
-	<a  name="services"></a>
-
-    <div class="content-section-a featured-project-section">
-
-        <div class="container">
-            <div class="project-case-study">
-                <div class="project-case-header">
-                    <p class="card-kicker">Featured Personal Project</p>
-                    <h2><a target="_blank" href="https://sixdegreestojoerogan.com">Six Degrees to Joe Rogan</a></h2>
-                    <p class="lead">
-                        I built an interactive podcast network analysis website that lets people explore how podcasts,
-                        hosts, and guests are connected. The project started as a playful "six degrees" idea and grew
-                        into a full data product spanning ingestion, LLM extraction, entity resolution, graph analytics,
-                        machine learning, automation, visualization, UX design, and production deployment.
-                    </p>
-                    <p class="project-actions">
-                        <a target="_blank" href="https://sixdegreestojoerogan.com" class="btn btn-primary btn-lg">
-                            <i class="fa fa-external-link fa-fw"></i> Visit the site
-                        </a>
-                    </p>
-                </div>
-
-                <div class="project-detail-grid">
-                    <article class="project-detail-card">
-                        <h3>Data and LLM Workflows</h3>
-                        <p>
-                            The system ingests podcast feeds and chart data, preserves raw snapshots, parses episode
-                            metadata, and uses a multi-stage OpenAI Batch API workflow to extract likely guest names
-                            from messy titles and descriptions.
-                        </p>
-                    </article>
-                    <article class="project-detail-card">
-                        <h3>Entity Resolution</h3>
-                        <p>
-                            Raw guest names are normalized into canonical people using aliases, observations, candidate
-                            pairs, matching scores, and reviewable metadata so the graph is built on cleaner identities
-                            instead of one-off text strings.
-                        </p>
-                    </article>
-                    <article class="project-detail-card">
-                        <h3>Graph Analytics</h3>
-                        <p>
-                            The app builds host/guest and podcast-similarity graphs, calculates centrality and evolution
-                            metrics with NetworkX, and powers shortest-path searches, rankings, network maps, overlap
-                            analysis, and recommendation surfaces.
-                        </p>
-                    </article>
-                    <article class="project-detail-card">
-                        <h3>ML Predictions</h3>
-                        <p>
-                            I trained experimental models to predict plausible future podcast-guest links using temporal
-                            train/test windows, graph structure, category compatibility, recency, repeat behavior, and
-                            activity features.
-                        </p>
-                    </article>
-                    <article class="project-detail-card">
-                        <h3>Product and UX</h3>
-                        <p>
-                            The site turns a complex graph/ML system into browsable features: Six Degrees path search,
-                            maps, recommendations, rankings, podcast and person pages, methodology notes, and caveated
-                            prediction views.
-                        </p>
-                    </article>
-                    <article class="project-detail-card">
-                        <h3>Automation and Deployment</h3>
-                        <p>
-                            A weekly production pipeline scrapes new data, reruns extraction and entity resolution,
-                            refreshes graph metrics, regenerates plots, scores predictions, audits new links, and reports
-                            pipeline status.
-                        </p>
-                    </article>
-                </div>
-            </div>
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-    <div class="content-section-b">
-
-        <div class="container">
-            <div class="legacy-projects-header">
-                <p class="card-kicker">Project Archive</p>
-                <h2>Legacy projects from before 2019</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a target="_blank" href="https://github.com/brooksjaredc/instagram_clustering">Instagram Clustering</a></h2>
-                    <p class="lead">My dad is a nature photographer and has over 1700 of his photos on his <a target="_blank" href="https://www.instagram.com/djbrooksjr/">instagram account</a>. I scrapped the photos from his account. I wanted to try out some image recommendations (i.e. show me similar photos to the selected photo) and try to see if I could properly cluster them, as a first look suggests there are certain categories of photo, e.g. landscape, elk/moose, birds, etc.</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" width="275" src="/img/instagram.png" alt="Instagram picture">
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-b -->
-
-    <div class="content-section-a">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a href="https://github.com/brooksjaredc/intel_image_classification">Intel Image Classification</a></h2>
-                    <p class="lead">Tensorflow has great tools for image analysis and classification, so I wanted to try them out for myself. To get started I used the <a target="_blank" href="https://www.kaggle.com/puneet6060/intel-image-classification">Intel Image Classification Dataset</a> and follow a standard approach. Then I used a set of images scraped from google image search and experimented with transfer learning.</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6"><br><br>
-                    <img class="img-responsive img-thumbnail" src="/img/tensorflow_image.jpeg" alt="Tensorflow picture">
-                </div>
-            </div>
-
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-
-    <div class="content-section-b">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a target="_blank" href="https://github.com/brooksjaredc/covid_cases_forecaster">Covid Cases Forecaster</a></h2>
-                    <p class="lead">Time series forecasting involves using historical scalar data of a time series to predict future observations. I used an <a target="_blank" href="https://en.wikipedia.org/wiki/Autoregressive_integrated_moving_average">ARIMA</a> model on the number of daily Covid cases in the US, which I scraped from <a target="_blank" href="https://en.wikipedia.org/wiki/Template:COVID-19_pandemic_data/United_States_medical_cases">Wikipedia</a>. I also added the number of daily protests (downloaded from <a target="_blank" href="https://acleddata.com/special-projects/us-crisis-monitor/">here</a>) as an exogenous variable to the model, which resulted in a better fit to the model.</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" src="/img/covid_forecast.png" alt="Covid cases picture">
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-b -->
-
-
-    <div class="content-section-a">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a href="https://github.com/brooksjaredc/grocery_recommender">Grocery Cart Recommender</a></h2>
-                    <p class="lead">Collaborative filtering recommendation systems are fun, but it's hard to find data for it that's not proprietary. So I used a clean dataset from <a target="_blank" href="https://www.kaggle.com/">Kaggle</a>, transform the data, and feed it to <a target="_blank" href="hhttps://en.wikipedia.org/wiki/Singular_value_decomposition">SVD</a>, and test it using standard and custom methods.</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6"><br><br>
-                    <img class="img-responsive img-thumbnail" src="/img/shopping-cart-grocery-store.jpg" alt="Grocery picture">
-                </div>
-            </div>
-
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-
-    <div class="content-section-b">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a target="_blank" href="https://github.com/brooksjaredc/ad_auction">Ad Auction</a></h2>
-                    <p class="lead">I used Thompson sampling to simulate how a website might employ ad auctions to decide which ad should be placed on the website based off the expected value. The document shows how to continuously update the model after several campaigns and how this affects the distributions of expected values. This follows this <a target="_blank" href="https://www.countbayesie.com/blog/2020/9/26/learn-thompson-sampling-by-building-an-ad-auction">blog entry</a>.</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" src="/img/distr.png" alt="Ad Auction picture">
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-b -->
-
-    <div class="content-section-a">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a href="https://github.com/brooksjaredc/marvel_transcripts">Marvel Movie Scripts NLP</a></h2>
-                    <p class="lead">I used Natural Language Processing (NLP) tools to analyze Marvel Movie Transcripts from <a href="https://transcripts.fandom.com/wiki/Category:Marvel_Transcripts">this website</a>. I used the scraped transcripts to some classification (MCU vs. other marvel projects) and some <a href="https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation">Latent Dirichlet Allocation (LDA)</a> to see which movies are most similar to each other. Both approaches ended up relying heavily on the names, which, due mainly to the inconsistent script structure, was infeasible to properly remove.</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6"><br><br>
-                    <img class="img-responsive img-thumbnail" src="/img/marvel.png" alt="Marvel Logo">
-                </div>
-            </div>
-
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-
-    <div class="content-section-b">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a target="_blank" href="https://github.com/brooksjaredc/crypto_picker">Crypto Picker</a></h2>
-                    <p class="lead">While I was a Data Science Fellow at <a target="_blank" href="https://insightfellows.com/data-science">Insight Data Science</a> I worked on a machine learning web application that assists cryptocurrency investors in growing their portfolios. The web app was launched to a domain name using AWS, but has since been taken down due to costs. You can find the code to analyze the data and build the model in my github repo <a target="_blank" href="https://github.com/brooksjaredc/crypto_project">here</a> and the code to build and launch the web app <a target="_blank" href="https://github.com/brooksjaredc/crypto_picker">here</a>.</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" src="/img/cryptocurrency-bitcoin-1280x720.jpg" alt="Crypto picture">
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-b -->
-
-
-    <div class="content-section-a">
-
-        <div class="container">
-
-<!--             <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Pending</h2>
-                    <p class="lead"></p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" src="/img/mystery-box.jpg" alt="Data picture">
-                </div>
-            </div> -->
-
-
-            <div class="row">
-                <div class="col-lg-5 col-lg-offset-1 col-sm-push-6  col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading"><a target="_blank" href="https://www.kaggle.com/jcbrooks">Kaggle Kernels and Competitions</a></h2>
-                    <p class="lead"><a target="_blank" href="https://www.kaggle.com/">Kaggle</a> is a website where users can post datasets and others can post analyses, or <a target="_blank" href="https://www.kaggle.com/kernels">kernels</a>, both of which can be upvoted and be seen by more users. Companies and organizations often post <a target="_blank" href="https://www.kaggle.com/competitions">competitions</a> where they supply a dataset and offer cash prizes to whoever submits the best set of predictions. I used this site to practice and refine my python and machine learning skills. <a target="_blank" href="https://www.kaggle.com/jcbrooks">Here</a> are a few of my submissions.</p>
-                </div>
-                <div class="col-lg-5 col-sm-pull-6  col-sm-6">
-                    <img class="img-responsive img-thumbnail" src="/img/kaggle.png" alt="Data picture">
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-a -->
-
-    <div class="content-section-b">
-
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-sm-6">
-                    <hr class="section-heading-spacer">
-                    <div class="clearfix"></div>
-                    <h2 class="section-heading">Data Visualization</h2>
-                    <p class="lead">I took a graduate-level Data Visualization class in the Media and Arts Technology department at UCSB. We focused on using <a target="_blank" href="https://www.mysql.com/">MySQL</a> to query databases (specifically, checkout data for the Seattle Public Library for this course) and <a target="_blank" href="https://processing.org/">Processing</a> to display and visualize the data in 2D and 3D environments. For the final project, I used data generated from <a target="_blank" href="http://mesa.sourceforge.net/">MESA</a> for a star with the same mass as the Sun from birth to death. A video from the resulting visualization is presented to the right.</p>
-                </div>
-                <div class="col-lg-5 col-lg-offset-2 col-sm-6">
-                    <video class="img-responsive img-thumbnail" id="kipp" src="kipp_hills.mp4" controls preload="metadata" poster="line-000001.png">Sorry, your browser doesn't support embedded videos.</video>
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.content-section-b -->
-
-	<a  name="contact"></a>
-    <div class="banner">
-
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-6">
-                    <h2>Learn more about me:</h2>
-                </div>
-                <div class="col-lg-6">
-                    <ul class="list-inline banner-social-buttons">
-                        <li>
-                            <a href="/resume/jared_brooks_resume.pdf" class="btn btn-default btn-lg"><i class="fa fa-file-pdf-o fa-fw"></i> <span class="network-name">Resume</span></a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/brooksjaredc" class="btn btn-default btn-lg"><i class="fa fa-github fa-fw"></i> <span class="network-name">Github</span></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/brooksjaredc" class="btn btn-default btn-lg"><i class="fa fa-linkedin fa-fw"></i> <span class="network-name">Linkedin</span></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-        <!-- /.container -->
-
-    </div>
-    <!-- /.banner -->
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <ul class="list-inline">
-                        <li>
-                            <a href="/">Home</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="/work_experience">Work Experience</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="/research">Research</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="/projects">Projects</a>
-                        </li>
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="/personal">Personal</a>
-                        </li>                        
-                        <li class="footer-menu-divider">&sdot;</li>
-                        <li>
-                            <a href="/contact">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- jQuery -->
-    <script src="/js/jquery.js"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="/js/bootstrap.min.js"></script>
-
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/">Jared Brooks</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/work_experience/">Experience</a>
+    <a href="/projects/" aria-current="page">Projects</a>
+    <a href="/research/">Research</a>
+    <a href="/personal/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <a class="pdf" href="/resume/jared_brooks_resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<article class="story">
+    <p class="label">Independent projects</p>
+    <h1>Mapping the podcast universe</h1>
+    <p class="intro">How many introductions separate your favorite podcast host from Joe Rogan? I built Six Degrees to Joe Rogan to trace those connections through guest appearances.</p>
+
+    <figure class="network">
+      <figcaption class="label">Fictional network · Three podcasts</figcaption>
+      <input id="aliases" type="checkbox" aria-controls="path-result">
+      <label for="aliases">Merge Sam Lee and S. Lee</label>
+      <svg viewBox="0 0 420 252" aria-hidden="true">
+        <path class="detour" d="M64 106 V184 L210 226 L356 184 V106"/>
+        <g class="separate">
+          <path d="M64 106 L126 48 M356 106 L294 48"/>
+          <circle cx="126" cy="48" r="8"/><text x="126" y="27">Sam Lee</text>
+          <circle cx="294" cy="48" r="8"/><text x="294" y="27">S. Lee</text>
+        </g>
+        <g class="merged">
+          <path class="shortcut" d="M64 106 L210 48 L356 106"/>
+          <circle cx="210" cy="48" r="8"/><text x="210" y="27">Sam Lee</text>
+        </g>
+        <rect x="6" y="85" width="116" height="42" rx="8"/>
+        <text x="64" y="112">Orbit</text>
+        <rect x="298" y="85" width="116" height="42" rx="8"/>
+        <text x="356" y="112">Signal</text>
+        <rect x="150" y="205" width="120" height="42" rx="8"/>
+        <text x="210" y="232">Field Notes</text>
+        <circle cx="64" cy="184" r="8"/><text x="106" y="174">Maya</text>
+        <circle cx="356" cy="184" r="8"/><text x="316" y="174">Alex</text>
+      </svg>
+      <div class="route" id="path-result" aria-live="polite">
+        <span class="separate"><strong>Four links.</strong> Orbit connects to Signal through Maya, Field Notes and Alex. The graph treats Sam Lee and S. Lee as different people.</span>
+        <span class="merged"><strong>Two links.</strong> Orbit and Signal now share Sam Lee. If the names belong to different people, this shortcut is a false connection.</span>
+      </div>
+    </figure>
+
+    <section id="podcasts">
+        <h2>From episode descriptions to a network</h2>
+        <p>Two podcasts can share a guest without ever mentioning each other. I built a Django and PostgreSQL application that lets listeners follow those connections, compare shows and discover new ones.</p>
+
+        <h3>Deciding when two names refer to one guest</h3>
+        <p>A nickname can split one guest into two people. A shared name can create a shortcut between unrelated shows. Either mistake can change the shortest path through the network.</p>
+        <p>I saved snapshots of podcast feeds and used the OpenAI Batch API to extract likely guest names from episode titles and descriptions. I then scored potential matches, keeping aliases and the original observations available for review. With those identities in place, I used NetworkX to find paths between people and measure how much shows overlap.</p>
+
+        <h3>Testing predictions against later episodes</h3>
+        <p>Can the network suggest who might appear next? I trained experimental models using past appearances, category overlap and activity patterns. I split episodes by date so I could test predictions on later appearances.</p>
+
+        <h3>Keeping the graph current</h3>
+        <p>I automated a weekly update that collects episodes, resolves new names, recomputes graph metrics and scores predictions. The pipeline also audits new connections and reports its status.</p>
+    </section>
+
+    <section id="stellar-evolution">
+        <p class="label">Scientific visualization</p>
+        <h2>A star’s life in motion</h2>
+        <p>For a graduate visualization course at UC Santa Barbara, I used Processing to animate a <a href="https://docs.mesastar.org/">MESA</a> simulation of a star born with the same mass as the Sun.</p>
+        <figure>
+            <video width="1400" height="900" id="kipp" src="kipp_hills.mp4" poster="line-000001.png" controls preload="none" aria-describedby="star-guide" aria-label="Evolution of a one-solar-mass star"></video>
+            <figcaption id="star-guide">Read the star from its surface on the left to its center on the right. Colored bands track mixing, nuclear burning and cooling. As hydrogen turns to helium, the bars at right track the changing amounts of hydrogen, helium, carbon and oxygen. The red mark on the timeline shows the Sun’s current age.</figcaption>
+        </figure>
+        <p><a href="kipp_hills.mp4">Open the video (MP4, 41 MB)</a> · <a href="/research/">Explore my astrophysics research</a></p>
+    </section>
+
+    <section>
+        <h2>Project archive</h2>
+        <details>
+            <summary>Earlier experiments in machine learning</summary>
+            <ul>
+                <li><a href="https://github.com/brooksjaredc/ad_auction">Ad auctions</a> — I simulated how Thompson sampling updates ad selection as evidence accumulates.</li>
+                <li><a href="https://github.com/brooksjaredc/grocery_recommender">Grocery recommendations</a> — I used matrix factorization to identify products shoppers might buy.</li>
+                <li><a href="https://github.com/brooksjaredc/instagram_clustering">Nature photography</a> — I explored visual similarity and clustering using my father’s wildlife and landscape photographs.</li>
+                <li><a href="https://github.com/brooksjaredc/intel_image_classification">Image classification</a> — I experimented with transfer learning in TensorFlow on natural scenes.</li>
+            </ul>
+        </details>
+    </section>
+</article>
+</main>
+<footer class="wrap foot">
+  <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
+  <a href="https://github.com/brooksjaredc">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
+  <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
+</footer>
 </body>
-
 </html>

@@ -1,28 +1,22 @@
 # Jared Brooks Personal Website
 
-This repository contains the static GitHub Pages site for Jared Brooks.
+Static portfolio for GitHub Pages. Serve the repository root so absolute paths resolve correctly. No build or package installation is required.
 
-The site is currently a lightweight HTML/CSS portfolio focused on professional experience, selected data science projects, astrophysics research, and contact information.
-
-## Local Preview
-
-From the repository root:
+## Preview and verify
 
 ```sh
-python3 -m http.server 8000
+python3 _tools/check_site.py
+python3 -m http.server 8774 --bind 127.0.0.1
 ```
 
-Then open:
+Open [the local preview](http://127.0.0.1:8774/). The checker covers local HTML references and fragments. Check external destinations separately.
 
-```text
-http://localhost:8000/
-```
+## Editing the site
 
-## Key Files
-
-- `index.html`: homepage and primary professional landing page
-- `css/landing-page.css`: shared styling plus the refreshed homepage styles
-- `work_experience/index.html`: professional experience details
-- `projects/index.html`: data science project archive
-- `research/index.html`: academic research and publications
-- `resume/jared_brooks_resume.pdf`: public resume linked from the site
+- `css/portfolio.css` provides the shared layout. Navigation is static HTML on each page.
+- `index.html` introduces selected work. Preserve the experience, ai-work and research anchors.
+- `work_experience/` contains the career narrative and the Risk Score case. Keep the synthetic example’s initial HTML values in sync with its script.
+- `projects/` contains the fictional podcast graph, stellar video and project archive. Test both states of the guest checkbox, the archive and video playback.
+- `research/` contains publication summaries. Keep the original myCarousel IDs so old links still open the corresponding paper.
+- `personal/` and `contact/` hold the biography and contact options.
+- `resume/jared_brooks_resume.pdf` is the linked résumé. Check its contents and any other public PDF copies before release.
