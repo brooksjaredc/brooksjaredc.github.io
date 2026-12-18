@@ -1,0 +1,24 @@
+.race {
+  display:grid;
+  grid-template-columns: 1.08fr 1fr;
+  align-items:center;
+  gap:24px;
+  padding:22px;
+  background:#e7eeea;
+  border-radius:12px;
+}
+.race img { background:white; padding:8px; aspect-ratio:1; object-fit:contain }
+.race figcaption { margin:0 }
+.race strong { display:block; margin:10px 0; color:var(--ink); font-size:23px; line-height:1.15; letter-spacing:-.025em }
+.race figcaption a { display:block; margin-top:12px; font-weight:600 }
+.story .closing:not(.label) {
+  margin:32px 0;
+  padding:clamp(22px,4vw,36px);
+  background:linear-gradient(110deg,#0b212b,#104343);
+  color:white;
+  border-radius:10px;
+  font:clamp(21px,3vw,26px)/1.45 Georgia,serif;
+}
+@media(max-width:680px) {
+  .race { grid-template-columns:1fr; padding:16px; gap:16px }
+}
