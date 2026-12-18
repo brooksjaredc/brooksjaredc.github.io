@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Property owner matching | Jared Brooks</title>
-  <meta name="description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at Abodemine.">
+  <meta name="description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at AbodeMine.">
   <link rel="canonical" href="https://brooksjaredc.github.io/work_experience/entity-resolution/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://brooksjaredc.github.io/work_experience/entity-resolution/">
   <meta property="og:title" content="Property owner matching | Jared Brooks">
-  <meta property="og:description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at Abodemine.">
+  <meta property="og:description" content="How I matched property owners across real estate transactions, corrected a false merge and built an investor identity graph at AbodeMine.">
   <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
   <meta property="og:image:alt" content="Jared Brooks">
   <link rel="icon" href="/img/jb.png">
@@ -31,7 +31,7 @@
 </header>
 <main id="main">
 <article class="story">
-  <p class="label">Abodemine · Entity resolution</p>
+  <p class="label">AbodeMine · Entity resolution</p>
   <h1>How one false match can join two property portfolios</h1>
   <p class="intro">I launched a nationwide system in dbt to match property owners across real estate transactions. I corrected a false merge that had grouped unrelated records together. The tricky part of this kind of error is how far it can spread.</p>
 
@@ -61,12 +61,12 @@
   <p>In this example, the system treats any records connected by a path as belonging to the same owner. One bad link creates twelve incorrect pairings across the two groups. That’s why it’s worth checking the size and composition of the resulting groups alongside the accuracy of individual matches.</p>
 
   <h2>Connecting LLCs without conflating them</h2>
-  <p>Two LLCs can share an owner and still be distinct legal entities. For the investor identity graph I built at Abodemine, the goal was to represent that relationship while keeping the companies separate.</p>
+  <p>Two LLCs can share an owner and still be distinct legal entities. For the investor identity graph I built at AbodeMine, the goal was to represent that relationship while keeping the companies separate.</p>
   <p>I used noisy-OR scoring to combine evidence for a common owner. The distinction matters when several weak signals point in the same direction. They can strengthen a proposed link, but repeated copies of the same evidence can make it look more convincing than it is.</p>
 
   <h2>Keeping client IDs stable</h2>
   <p>A better match can change the graph from one release to the next. A client who saved an investor ID still needs to be able to use it. I served the graph results through ClickHouse and preserved client-facing identifiers across releases.</p>
-  <p><a href="/work_experience/#abodemine">More of my work at Abodemine</a></p>
+  <p><a href="/work_experience/#abodemine">More of my work at AbodeMine</a></p>
 </article>
 </main>
 <footer class="wrap foot">
