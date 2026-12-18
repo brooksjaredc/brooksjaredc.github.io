@@ -1,0 +1,137 @@
+:root {
+  --paper: #faf9f6;
+  --ink: #102e35;
+  --teal: #00685f;
+  --muted: #425961;
+  --rule: #c8d3ce;
+  --light: #a6e5d1;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 "Helvetica Neue", Arial, sans-serif }
+a { color: var(--teal); text-underline-offset: .23em }
+a:hover { text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #c5781b; outline-offset: 5px }
+.skip { position: absolute; top: -100px; left: 1em; background: white; padding: .5em; z-index: 2 }
+.skip:focus { top: 1em }
+.wrap { width: min(1100px, 90%); margin: auto }
+h1,h2,h3,p { margin: 0 }
+h1,h2,h3 { line-height: 1.12; letter-spacing: -.035em; text-wrap: balance }
+h1 { font-size: clamp(38px,5vw,64px) }
+h2 { font-size: clamp(30px,3vw,40px) }
+h3 { font-size: clamp(23px,2.1vw,30px); letter-spacing: -.025em; line-height: 1.2 }
+.label { color: var(--teal); font: 600 12px/1.5 ui-monospace, Menlo, monospace; letter-spacing: .085em; text-transform: uppercase }
+.mast,.nav,.actions,.foot { display: flex; align-items: center; gap: 28px; font-size: 16px; font-weight: 500 }
+.mast,.foot { justify-content: space-between; min-height: 76px }
+.mast a,.foot a { color: var(--ink); text-decoration: none }
+.mast a:hover,.foot a:hover,h3 a:hover { text-decoration: underline }
+.brand { font-weight: 700; letter-spacing: -.04em; font-size: 21px }
+.pdf { border: 1px solid var(--rule); padding: 7px 14px; border-radius: 6px }
+.hero { background: linear-gradient(110deg, #0b212b, #104343); color: white; overflow: hidden }
+.hero-inner { padding-block: clamp(54px,5vw,80px); position: relative; isolation: isolate }
+.hero .label { color: var(--light) }
+.hero h1 { font-size: clamp(48px,5.7vw,82px); margin: 12px 0 18px; letter-spacing: -.055em }
+.hero h1 span { font-weight: 400; color: #d1e6e3 }
+.summary { font-size: clamp(18px,1.55vw,22px); max-width: min(60%, 610px); color: #e0edec; line-height: 1.5 }
+.portrait { position: absolute; width: min(26%, 282px); right: 4%; top: 50%; transform: translateY(-50%); z-index: -1 }
+.portrait-frame { aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 4px solid #ffffff2e }
+.portrait img { width: 144%; height: auto; display: block; transform: translate(-17%, -15%) }
+.portrait::before,.portrait::after { content: ""; position: absolute; inset: -14% -52%; border-radius: 50%; border: 1px solid #a6e5d142; transform: rotate(-28deg); z-index: -1 }
+.portrait::after { inset: -34% -32%; transform: rotate(44deg); border-color: #a6e5d12e; background: radial-gradient(circle at 50% 0, var(--light) 4px, transparent 5px) }
+.actions { margin-top: 28px }
+.actions a { color: white }
+.actions .button { display: inline-flex; align-items: center; gap: 14px; background: var(--light); color: #0b3032; text-decoration: none; padding: 12px 19px; border-radius: 6px; font-weight: 600 }
+.button:hover { background: #c3f4e6 }
+.work { padding: 50px 0 22px }
+.work h2 { margin-bottom: 26px }
+.work article { border-top: 1px solid var(--rule); display: grid; grid-template-columns: 28% 1fr; gap: 3%; padding: 34px 0 }
+.work .label { padding-top: 6px }
+.work h3 a { text-decoration: none; color: inherit }
+.work article div p,.foundation p:not(.label) { margin: 12px 0; color: var(--muted); max-width: 66ch }
+.more { font-size: 16px; font-weight: 600 }
+.foundation { background: #e7eeea; padding-block: 52px }
+.foundation h2 { margin-top: 14px }
+.foot { padding-block: 32px; flex-wrap: wrap; gap: 15px }
+.foot a { overflow-wrap: anywhere }
+.story { width: min(760px,90%); margin: 48px auto 72px }
+.story h1 { margin: 14px 0 24px }
+.story h2 { margin: 40px 0 18px }
+.story h3 { margin: 28px 0 12px }
+.story p:not(.label) { color: var(--muted); margin-bottom: 18px }
+.story .intro { font-size: clamp(20px,2vw,24px); line-height: 1.5 }
+.story section { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--rule) }
+.story section h2:first-child,.story .label + h2 { margin-top: 10px }
+@media(max-width: 900px) {
+  .mast { gap: 12px }
+  .nav { gap: 18px }
+  .work article { display: block }
+  .work .label { padding: 0 0 12px }
+}
+@media(max-width: 740px) {
+  body { font-size: 17px }
+  .mast { flex-wrap: wrap; gap: 8px; padding: 12px 0 }
+  .nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; font-size: 15px }
+  .nav a { padding-block: 6px }
+  .hero-inner { padding-block: 36px }
+  .portrait { width: 72px; top: 30px; right: 0; transform: none }
+  .hero .label { font-size: 10px; max-width: calc(100% - 75px) }
+  .hero h1 { font-size: clamp(28px,8.1vw,46px); margin: 8px 0 26px; max-width: calc(100% - 75px) }
+  .summary { max-width: 100% }
+  .actions { gap: 18px; font-size: 15px; margin-top: 22px }
+  .actions .button { padding: 11px 12px; gap: 6px }
+  .work,.foundation { padding-block: 32px }
+  .work h2 { margin-bottom: 20px }
+  .work article { padding: 24px 0 }
+  .foot { justify-content: start; gap: 14px 22px }
+  .foot a:first-child { width: 100% }
+  .story { margin-block: 24px 48px }
+}
+@media(max-width: 360px) {
+  .nav { font-size: 13px }
+  .hero h1 { font-size: 26px }
+  .portrait { width: 62px }
+  .hero .label { max-width: 165px }
+}
+.story a { overflow-wrap: anywhere }
+
+/* Supporting pages */
+.nav [aria-current="page"] { color: var(--teal); text-decoration: underline; text-underline-offset: 6px }
+figure { margin: 30px 0 }
+figure img, .story video { display: block; width: 100%; height: auto; border-radius: 10px }
+figcaption { color: var(--muted); font-size: 16px; line-height: 1.5; margin-top: 12px }
+.photo-pair { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: 24px; margin: 32px 0 }
+.photo-pair figure { margin: 0 }
+.photo-pair img { aspect-ratio: 1; object-fit: cover }
+.story li + li { margin-top: 12px }
+.story ul, .story ol { padding-left: 1.25em }
+.story details { border-top: 1px solid var(--rule); padding: 14px 0 }
+.story summary { cursor: pointer; color: var(--teal); font-weight: 600; line-height: 1.4; padding: 5px 0 }
+.story summary:hover { text-decoration: underline }
+.story details[open] summary { margin-bottom: 12px }
+.story :target { scroll-margin-top: 18px }
+
+/* Each edge joins a guest to a podcast they appeared on. */
+.network { background: var(--ink); color: white; padding: clamp(12px,4vw,32px); border-radius: 12px }
+.network figcaption { margin: 0 0 16px; color: #e3f3f2 }
+.network figcaption strong { display:block; font-size:clamp(20px,3vw,25px); line-height:1.25; color:white; margin-bottom:10px }
+.network input { width: 20px; height: 20px; vertical-align: middle; margin: 0; accent-color: var(--light) }
+.network > label { display:inline-block; vertical-align:middle; width:calc(100% - 30px); padding-left:6px; cursor:pointer; font-size:16px; line-height:1.4; font-weight:600 }
+.connections { display:grid; position:relative; grid-template-columns:repeat(6,1fr); grid-template-rows:80fr 140fr 80fr; height:clamp(310px,48vw,360px); align-items:center; margin:14px 0 }
+.connections svg { position:absolute; inset:0; width:100%; height:100% }
+.connections path { fill:none; stroke:#93acb0; stroke-width:2; vector-effect:non-scaling-stroke }
+.connections > :is(div,label) { position:relative; grid-column:span 2; margin:auto; width:94%; max-width:156px; text-align:center; padding:10px 0; font-size:clamp(13px,2.6vw,18px); font-weight:600; line-height:1.2 }
+.connections span { display:block; font:600 clamp(10px,1.6vw,12px) ui-monospace,monospace; text-transform:uppercase; letter-spacing:.08em; margin-bottom:4px }
+.connections .show { grid-row:2; border-radius:8px; background:#d4f5e9; color:var(--ink) }
+.connections .guest { background:#402f24; color:#ffdaa6; border:1px solid #ffc785; border-radius:32px; max-width:132px }
+.connections label { cursor:pointer; text-underline-offset:3px }
+.connections label:hover { background:#644835 }
+.connections .separate:first-of-type { grid-column:1 / 3 }
+.connections .separate + .separate { grid-column:5 / 7 }
+.connections .merged { grid-column:3 / 5 }
+.connections .show + .guest { grid-column:2 / 4; grid-row:3 }
+.connections .guest:last-child { grid-column:4 / 6; grid-row:3 }
+.network input:not(:checked) ~ .connections .detour, .network input:checked ~ .connections .shortcut {
+  stroke: var(--light); stroke-width: 5
+}
+.network input:checked ~ * .separate, .network input:not(:checked) ~ * .merged { display:none }
+.network .route { color:#e3f3f2; font-size:16px; line-height:1.5; border-top:1px solid #537176; padding-top:16px }
+.network .route strong { color:var(--light) }

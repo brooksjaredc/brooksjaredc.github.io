@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 174">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#fff"/><stop offset=".22" stop-color="#ceeaff"/><stop offset=".27" stop-color="#92cdff" stop-opacity=".8"/><stop offset="1" stop-color="#4585ed" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="head" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3">
+      <path d="M0 0L6 3 0 6Z" fill="#a6e5d1"/>
+    </marker>
+  </defs>
+  <g transform="rotate(-15 160 74)" fill="none" stroke="#a6e5d1">
+    <ellipse cx="160" cy="74" rx="120" ry="48" opacity=".38" stroke-dasharray="4 5"/>
+    <path d="M40 74C40 7 239 18 239 74S105 104 105 74" stroke-width="2" marker-end="url(#head)"/>
+    <path d="M280 74C280 141 81 130 81 74S215 44 215 74" stroke-width="2" marker-end="url(#head)"/>
+    <circle cx="105" cy="74" r="60" fill="url(#glow)" stroke="none"/>
+    <circle cx="215" cy="74" r="60" fill="url(#glow)" stroke="none"/>
+    <circle cx="105" cy="74" r="12" fill="white" stroke="none"/>
+    <circle cx="215" cy="74" r="12" fill="white" stroke="none"/>
+  </g>
+  <path d="M107 110l-23 24M213 82l23 52" stroke="#91c6c7"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">
+    <text x="82" y="156">White dwarf</text><text x="238" y="156">White dwarf</text>
+  </g>
+</svg>

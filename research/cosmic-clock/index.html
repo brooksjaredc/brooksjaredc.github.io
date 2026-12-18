@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From a three-hour orbit to the age of the universe | Jared Brooks</title>
+  <meta name="description" content="How my simulations of helium stars and white dwarfs connect to Type Ia supernovae, the cosmic distance ladder and the age of the universe.">
+  <link rel="canonical" href="https://brooksjaredc.github.io/research/cosmic-clock/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brooksjaredc.github.io/research/cosmic-clock/">
+  <meta property="og:title" content="From a three-hour orbit to the age of the universe | Jared Brooks">
+  <meta property="og:description" content="How my simulations of helium stars and white dwarfs connect to Type Ia supernovae, the cosmic distance ladder and the age of the universe.">
+  <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
+  <meta property="og:image:alt" content="Jared Brooks">
+  <link rel="icon" href="/img/jb.png">
+  <link rel="stylesheet" href="/css/portfolio.css">
+  <link rel="stylesheet" href="/research/cosmic-clock/story.css?v=3">
+  <script src="/research/cosmic-clock/light.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/">Jared Brooks</a>
+  <nav id="site-navigation" class="nav" aria-label="Main">
+    <a href="/work_experience/">Experience</a>
+    <a href="/projects/">Projects</a>
+    <a aria-current="location" href="/research/">Research</a>
+    <a href="/personal/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <a class="pdf" href="/resume/jared_brooks_resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<article class="story">
+  <p class="label"><a href="/research/">Astrophysics</a> · The big picture</p>
+  <h1>From a three-hour orbit to the age of the universe</h1>
+  <p class="intro">I ran six simulations. In each, a white dwarf as massive as the Sun orbited a helium star every three hours. I changed the mass of the helium star. In five runs, carbon ignited at the white dwarf’s center. In the sixth, an outer shell ignited first.</p>
+
+  <figure class="ignitions">
+    <figcaption>
+      <strong>Where carbon ignited first</strong>
+      These schematic cross sections show the first spark of carbon burning. Only the heaviest helium companion, at 1.8 times the Sun’s mass, led to shell ignition.
+    </figcaption>
+    <div class="runs" aria-hidden="true">
+      <span>1.3</span><span>1.4</span><span>1.5</span><span>1.6</span><span>1.7</span><span>1.8</span>
+      <b>Core ignition</b><b>Shell</b>
+    </div>
+  </figure>
+
+  <h2>A race inside a dying star</h2>
+  <p>Astronomers use Type Ia supernovae to measure distances across the universe. Yet we’re still working out which pairs of stars produce these explosions, and how often each route succeeds.</p>
+  <p>The <a href="https://arxiv.org/abs/1312.0628">two classic scenarios</a> get their names from how many white dwarfs are involved. My simulations focused on the single-degenerate route.</p>
+  <figure class="binaries">
+    <div>
+      <img src="transfer.svg" width="320" height="174" alt="A stream of gas from a helium star feeds a disk around a white dwarf.">
+      <strong>Single-degenerate</strong>
+      A white dwarf gains mass from a companion that hasn’t become a white dwarf. In my models, that companion was a compact helium star.
+    </div>
+    <div>
+      <img src="merger.svg" width="320" height="174" alt="Two white dwarfs spiral inward along shrinking orbits.">
+      <strong>Double-degenerate</strong>
+      Two white dwarfs lose orbital energy to gravitational waves. They spiral closer together and can eventually merge.
+    </div>
+    <figcaption>Two possible routes to a Type Ia supernova. Sizes and orbits are schematic.</figcaption>
+  </figure>
+  <p>In the systems I modeled, a carbon–oxygen white dwarf could burn the incoming helium steadily. That gave it a chance to grow until carbon ignited deep in its core, potentially triggering a Type Ia supernova.</p>
+
+  <figure class="race">
+    <a href="/research/#myCarousel-carbon-shell">
+      <img src="/research/figures/carbon-shell.png" alt="Six model tracks. Five end at central carbon ignition. The highest-mass donor leads to ignition in a shell.">
+    </a>
+    <figcaption>
+      <span class="label">Same starting orbit · Six different companions</span>
+      <strong>What if the star grows too fast?</strong>
+      In our simulations, the most massive donor supplied helium so quickly that carbon ignited in an outer shell first. That can shut down the very route to an explosion we were looking for.
+      <a href="/research/#myCarousel-carbon-shell">Explore Figure 3 in our paper →</a>
+    </figcaption>
+  </figure>
+
+  <h2>How to measure a galaxy’s distance</h2>
+  <figure class="observation">
+    <a href="https://esahubble.org/images/opo9919i/">
+      <img src="sn1994d.jpg" width="700" height="700" loading="lazy" alt="The disk of NGC 4526 runs diagonally across the frame. Supernova 1994D shines below it on the left.">
+    </a>
+    <figcaption>
+      <span class="label">Hubble · NGC 4526</span>
+      <strong>Can you spot the explosion?</strong>
+      The glow in the middle comes from the galaxy’s center. The sharp point of light at the lower left is <a href="https://science.nasa.gov/asset/hubble/supernova-1994d-in-galaxy-ngc-4526/">SN 1994D</a>, a single Type Ia supernova.
+      <small><a href="https://esahubble.org/images/opo9919i/">Image</a> by NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+    </figcaption>
+  </figure>
+  <p>Imagine watching the same explosion from twice as far away. Its light spreads over four times the area, so the same telescope collects only a quarter as much light.</p>
+  <figure class="brightness">
+    <figcaption><strong>Same explosion, different distance</strong></figcaption>
+    <div hidden>
+      <label for="distance">Distance from Earth <output id="ratio" for="distance">2.0×</output></label>
+      <input type="range" id="distance" min="1" max="4" step="0.1" value="2" aria-describedby="brightness-note">
+    </div>
+    <div class="reading">At the original distance <b>100%</b></div>
+    <div class="meter" aria-hidden="true"><span></span></div>
+    <div class="reading">Light collected here <output id="flux" for="distance">25%</output></div>
+    <div class="meter" aria-hidden="true"><span id="light-bar"></span></div>
+    <noscript>The second bar shows the view from twice the original distance.</noscript>
+    <small id="brightness-note">This <a href="https://science.nasa.gov/learn/basics-of-space-flight/chapter6-1/">inverse-square law</a> example assumes clear space and ignores cosmic expansion.</small>
+  </figure>
+  <p>Real Type Ia supernovae vary in brightness. Their <a href="https://arxiv.org/abs/astro-ph/0506583">color and the way they brighten and fade</a> help astronomers correct for those differences. That makes them <strong>standardizable candles</strong>. Once we calibrate them in galaxies whose distances we already know, we can use them to measure distances to far more remote galaxies.</p>
+
+  <p>That’s where the origin of the explosion matters. If different paths to a Type Ia leave subtle differences in brightness, could those differences skew our distances? Understanding which stars can explode helps us ask that question.</p>
+
+  <h2 id="redshift">What happens to the light on its way here?</h2>
+  <p>Picture a photon leaving a distant galaxy. As it travels, space expands. The distance between successive wave crests grows along with it. That shift toward longer wavelengths is called <strong>cosmological redshift</strong>.</p>
+  <figure class="spectrum">
+    <img src="wavelength.svg" width="360" height="255" loading="lazy" alt="Three snapshots of eight wave cycles stretching with the grid. The wavelength grows from 486 to 547 to 608 nanometers.">
+    <figcaption>Count the crests in each row. There are always eight, but they spread farther apart. In this example, the universe grew 25% in scale during the photon’s journey, so its wavelength grew 25% too.</figcaption>
+  </figure>
+  <p>How do we know what the wavelength was when the light left? Hydrogen leaves a distinctive pattern of lines in a spectrum. We can measure that pattern here on Earth and look for its stretched counterpart in the light from a galaxy.</p>
+  <figure class="spectrum">
+    <figcaption><strong>One pattern, stretched by space</strong></figcaption>
+    <div>Hydrogen in the lab</div>
+    <svg viewBox="0 0 300 86" aria-hidden="true">
+      <defs>
+        <linearGradient id="visible">
+          <stop stop-color="#9970ea"/><stop offset=".21" stop-color="#567af6"/>
+          <stop offset=".34" stop-color="#44d5ee"/><stop offset=".46" stop-color="#6ace68"/>
+          <stop offset=".59" stop-color="#fae772"/><stop offset=".78" stop-color="#fc8a40"/>
+          <stop offset="1" stop-color="#db4444"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#visible)">
+        <rect width="300" height="23" rx="3"/>
+        <rect y="63" width="300" height="23" rx="3"/>
+      </g>
+      <path d="M10 0v23 M34 0v23 M86 0v23 M112.5 63v23 M142.5 63v23 M207.5 63v23" stroke="#090f1a" stroke-width="3"/>
+      <path d="M10 23L112.5 63 M34 23L142.5 63 M86 23L207.5 63" stroke="#e4ebfc" stroke-dasharray="3 2" fill="none"/>
+    </svg>
+    <div>Hydrogen in a distant galaxy’s light</div>
+    <small>Follow the dotted lines. The same three dark bands appear at wavelengths 25% longer in this illustrative <a href="https://science.nasa.gov/asset/webb/what-is-cosmological-redshift/">redshift</a> example. The shift is exaggerated compared with the nearby galaxies used to measure today’s expansion.</small>
+  </figure>
+  <h2 id="big-bang">How far back can we wind the clock?</h2>
+  <p>Compare the distances of many galaxies with their <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/">redshifts</a> in the nearby universe and we can estimate the <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/">Hubble constant</a>, the rate of expansion today.</p>
+  <p>Now run the expansion backward. The distances between widely separated galaxies shrink. Go back far enough and even the stars and galaxies disappear. The matter that would form them was once packed into a much hotter, denser universe. That’s the starting point of the <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-big-bang/">Big Bang model</a>.</p>
+  <figure class="timeline">
+    <a href="expansion.jpg"><img src="expansion.jpg" width="1600" height="1152" loading="lazy" alt="NASA timeline widening from the hot early universe on the left through the first stars and galaxies to accelerated expansion on the right."></a>
+    <figcaption><strong>Read this timeline from right to left.</strong> The height of each slice shows how the scale of the universe changes with time. The narrow end represents an earlier era everywhere in space. The colored oval shows the ancient light we still detect today as the cosmic microwave background.
+    <small><a href="expansion.jpg">Enlarge timeline</a> · <a href="https://science.nasa.gov/mission/wmap/wmap-overview/">NASA / WMAP Science Team</a></small></figcaption>
+  </figure>
+  <p>Today’s rate gives us a time scale. To tell how much time has actually passed, we also need to know how expansion slowed and later accelerated. Combining a model of that history with observations of the oldest light in the universe gives an age of <a href="https://www.esa.int/media-advisories/news-media/media/media-advisories/n-7-2013-planck-reveals-an-almost-perfect-universe">about 13.8 billion years</a>.</p>
+  <p class="closing">That’s my favorite part of this story. Start with two stars circling each other every three hours. Follow the physics of where carbon catches fire, and suddenly you’re asking how old the universe is.</p>
+  <a class="more" href="/research/">← Back to my research</a>
+</article>
+</main>
+<footer id="contact" class="wrap foot">
+  <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
+  <a href="https://github.com/brooksjaredc">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
+  <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
+</footer>
+</body>
+</html>

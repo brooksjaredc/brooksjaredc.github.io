@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 174">
+  <defs>
+    <radialGradient id="donor" cx=".66" cy=".39" r=".67">
+      <stop stop-color="#fff"/><stop offset=".44" stop-color="#cce9ff"/><stop offset=".82" stop-color="#719ee9"/><stop offset="1" stop-color="#314292"/>
+    </radialGradient>
+    <radialGradient id="hot">
+      <stop stop-color="#fff"/><stop offset=".21" stop-color="#fff8d5"/><stop offset=".32" stop-color="#f79854" stop-opacity=".85"/><stop offset="1" stop-color="#ff6227" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#6faaff" stop-opacity=".8"/><stop offset="1" stop-color="#3374cc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="disk">
+      <stop stop-color="#fff"/><stop offset=".35" stop-color="#ffe8ac"/><stop offset=".72" stop-color="#f7a36c"/><stop offset="1" stop-color="#cc4d49" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="73" cy="76" r="75" fill="url(#halo)"/>
+  <path d="M94 65 Q165 89 189 64 C214 39 257 22 283 48" fill="none" stroke="#e78666" stroke-width="7" opacity=".4"/>
+  <path d="M92 65 Q165 89 189 64 C214 39 257 22 283 48" fill="none" stroke="#ffdaa0" stroke-width="2"/>
+  <path d="M145 68l10 7-11 5" fill="none" stroke="#fff" stroke-width="2.2"/>
+  <path d="M130 74 C111 64 112 31 76 30 A46 46 0 1 0 76 122 C108 121 116 83 130 74" fill="url(#donor)"/>
+  <g transform="rotate(-18 238 65)">
+    <ellipse cx="238" cy="65" rx="77" ry="27" fill="url(#disk)"/>
+    <g fill="none" stroke="#fff6bf" opacity=".68">
+      <ellipse cx="238" cy="65" rx="59" ry="20"/>
+      <ellipse cx="238" cy="65" rx="50" ry="17"/>
+      <ellipse cx="238" cy="65" rx="39" ry="13"/>
+    </g>
+  </g>
+  <circle cx="238" cy="65" r="49" fill="url(#hot)"/>
+  <circle cx="238" cy="65" r="11" fill="white"/>
+  <g fill="white" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">
+    <text x="73" y="156">Helium star</text><text x="238" y="156">White dwarf</text>
+    <text x="150" y="48" fill="#ffdaa0" font-size="13">Gas flow</text>
+  </g>
+  <path d="M238 90v44M73 126v8" stroke="#91c6c7"/>
+</svg>

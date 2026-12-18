@@ -1,337 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jared Brooks, PhD. Staff Data Scientist building machine learning systems, analytics products, and production data tooling.">
-    <meta name="author" content="Jared Brooks">
-    <link rel="icon" type="image/png" href="/img/jb.png?v=2" />
-    <title>Jared Brooks | Staff Data Scientist</title>
-
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/landing-page.css?v=20260529" rel="stylesheet">
-    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jared Brooks, PhD | Staff Data Scientist</title>
+  <meta name="description" content="Staff Data Scientist at AbodeMine working on entity resolution, property data and fraud detection.">
+  <link rel="canonical" href="https://brooksjaredc.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brooksjaredc.github.io/">
+  <meta property="og:title" content="Jared Brooks, PhD | Staff Data Scientist">
+  <meta property="og:description" content="Staff Data Scientist at AbodeMine working on entity resolution, property data and fraud detection.">
+  <meta property="og:image" content="https://brooksjaredc.github.io/img/jared-big-island.jpg">
+  <meta property="og:image:alt" content="Jared Brooks">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jared Brooks",
+    "jobTitle": "Staff Data Scientist",
+    "worksFor": { "@type": "Organization", "name": "AbodeMine" },
+    "url": "https://brooksjaredc.github.io/",
+    "image": "https://brooksjaredc.github.io/img/jared-big-island.jpg",
+    "sameAs": ["https://github.com/brooksjaredc", "https://www.linkedin.com/in/brooksjaredc"]
+  }
+  </script>
+  <link rel="icon" href="/img/jb.png">
+  <link rel="stylesheet" href="/css/portfolio.css">
 </head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="/">Jared Brooks</a>
+  <nav class="nav" aria-label="Main">
+    <a href="/work_experience/">Experience</a>
+    <a href="/projects/">Projects</a>
+    <a href="/research/">Research</a>
+    <a href="/personal/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <a class="pdf" href="/resume/jared_brooks_resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div class="portrait">
+      <div class="portrait-frame"><img src="/img/jared-big-island.jpg" width="800" height="1200" alt="Jared Brooks"></div>
+    </div>
+    <p class="label">Staff Data Scientist · AbodeMine</p>
+    <h1>Jared Brooks<span>, PhD</span></h1>
+    <p class="summary">At AbodeMine, I build entity resolution systems that match property owners across real estate records nationwide. I also built an investor graph that shows which LLCs share an owner.</p>
+    <div class="actions">
+      <a class="button" href="/work_experience/">Explore experience <span aria-hidden="true">→</span></a>
+      <a href="mailto:brooksjaredc@gmail.com">Email me</a>
+    </div>
+  </div>
+</div>
 
-<body class="home-page">
-    <nav class="navbar navbar-default navbar-fixed-top topnav home-nav" role="navigation">
-        <div class="container topnav">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#site-navigation">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand topnav" href="/">Jared Brooks</a>
-            </div>
-            <div class="collapse navbar-collapse" id="site-navigation">
-                <ul class="nav navbar-nav navbar-right">
-                    <li><a href="/work_experience">Experience</a></li>
-                    <li><a href="/#ai-work">AI Work</a></li>
-                    <li><a href="/research">Research</a></li>
-                    <li><a href="/projects">Projects</a></li>
-                    <li><a href="/personal">Personal</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<section class="wrap work" id="experience">
+  <h2>Selected work</h2>
+  <article id="ai-work">
+    <p class="label">AbodeMine · Entity resolution</p>
+    <div>
+      <h3><a href="/work_experience/entity-resolution/">When do two property records belong to the same owner?</a></h3>
+      <p>I launched nationwide property-owner matching and built an investor graph that connects LLCs to common owners. One challenge was correcting a false match that joined unrelated groups of records.</p>
+      <a class="more" href="/work_experience/entity-resolution/">Explore the ownership graph →</a>
+    </div>
+  </article>
+  <article>
+    <p class="label">Prove · Fraud detection</p>
+    <div>
+      <h3><a href="/work_experience/risk-score/">When should a customer face an extra identity check?</a></h3>
+      <p>I built Risk Score to flag fraud during signup. Move the cutoff to see how many more legitimate customers face an extra check for each additional fraud case caught.</p>
+      <a class="more" href="/work_experience/risk-score/">Try the interactive case study →</a>
+    </div>
+  </article>
+  <article>
+    <p class="label">Independent · Graph ML</p>
+    <div>
+      <h3><a href="/projects/">Mapping the podcast universe</a></h3>
+      <p>I built Six Degrees to Joe Rogan to trace connections between podcasts through shared guests. Try matching two guest names to see how the path between shows changes.</p>
+      <a class="more" href="/projects/">Explore the project →</a>
+    </div>
+  </article>
+</section>
 
-    <header class="portfolio-hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-copy">
-                    <p class="eyebrow">Staff Data Scientist at Abodemine</p>
-                    <h1>Jared Brooks, PhD</h1>
-                    <p class="hero-subtitle">
-                        I build production data science systems with a current focus on AI-assisted data integration,
-                        schema matching, machine learning, analytics platforms, and decision products.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="/resume/jared_brooks_resume.pdf" class="btn btn-primary btn-lg">
-                            <i class="fa fa-file-pdf-o fa-fw"></i> Resume
-                        </a>
-                        <a href="https://github.com/brooksjaredc" class="btn btn-default btn-lg">
-                            <i class="fa fa-github fa-fw"></i> GitHub
-                        </a>
-                        <a href="https://www.linkedin.com/in/brooksjaredc" class="btn btn-default btn-lg">
-                            <i class="fa fa-linkedin fa-fw"></i> LinkedIn
-                        </a>
-                    </div>
-                </div>
-                <div class="hero-profile">
-                    <img src="img/Jared on the Big Island-4.JPG" alt="Jared Brooks" class="profile-photo">
-                    <div class="profile-card">
-                        <span class="profile-label">Focus Areas</span>
-                        <ul>
-                            <li>AI and LLM data workflows</li>
-                            <li>Machine learning systems</li>
-                            <li>Python and SQL development</li>
-                            <li>Data product strategy</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <section class="proof-strip">
-            <div class="container">
-                <div class="proof-grid">
-                    <div>
-                        <strong>Staff Data Scientist</strong>
-                        <span>Current role at Abodemine</span>
-                    </div>
-                    <div>
-                        <strong>Senior Data Scientist</strong>
-                        <span>Previously at Prove</span>
-                    </div>
-                    <div>
-                        <strong>PhD Astrophysics</strong>
-                        <span>Computational modeling at UC Santa Barbara</span>
-                    </div>
-                    <div>
-                        <strong>AI Data Integration</strong>
-                        <span>LLM-assisted schema matching and canonicalization</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section recruiter-scan">
-            <div class="container">
-                <div class="section-intro">
-                    <p class="eyebrow">At a Glance</p>
-                    <h2>Senior data scientist for AI-heavy data products.</h2>
-                    <p>
-                        I am strongest in roles where messy real-world data, ML systems, and product judgment all matter.
-                        I bring a PhD research background, production ML experience, and hands-on AI system design.
-                    </p>
-                </div>
-                <div class="scan-grid">
-                    <article class="scan-card">
-                        <p class="card-kicker">Best Fit</p>
-                        <h3>Staff / Senior Data Scientist</h3>
-                        <p>Applied AI, production ML, identity/fraud risk, data quality, and analytics products.</p>
-                    </article>
-                    <article class="scan-card">
-                        <p class="card-kicker">Current Work</p>
-                        <h3>LLM schema matching</h3>
-                        <p>Mapping client loan tape workbooks to a 1,000+ attribute canonical property and loan dataset.</p>
-                    </article>
-                    <article class="scan-card">
-                        <p class="card-kicker">Proof Points</p>
-                        <h3>Models with product impact</h3>
-                        <p>99% AL=3 accuracy, 98% fraud caught at 3% friction, and 200% faster model deployment cycles.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section portfolio-section-alt strengths-section">
-            <div class="container">
-                <div class="section-intro">
-                    <p class="eyebrow">What I’m Good At</p>
-                    <h2>Building data science systems that survive contact with reality.</h2>
-                    <p>
-                        My best work happens where models, data pipelines, business rules, monitoring, and human review
-                        have to fit together into something reliable.
-                    </p>
-                </div>
-                <div class="strength-grid">
-                    <article class="strength-card">
-                        <h3>Applied AI and LLM workflows</h3>
-                        <p>Prompting, structured outputs, semantic validation, deterministic rule engines, and human-in-the-loop feedback.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Production machine learning</h3>
-                        <p>Model development, deployment patterns, evaluation pipelines, monitoring, drift detection, and maintainability.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Data quality and canonicalization</h3>
-                        <p>Schema matching, entity resolution, enum mapping, normalization, and turning inconsistent inputs into trusted data.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Data investigation and insight extraction</h3>
-                        <p>Exploring unfamiliar datasets, finding product-relevant signal, identifying limitations, and tracing anomalies back to their source.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Fraud and identity signals</h3>
-                        <p>Risk scoring, onboarding signal aggregation, trust models, verification systems, and friction-aware product tradeoffs.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Python engineering for data teams</h3>
-                        <p>Reusable repositories, pytest, CI/CD, service patterns, and tools that reduce repeated scripting and fragile workflows.</p>
-                    </article>
-                    <article class="strength-card">
-                        <h3>Scientific thinking</h3>
-                        <p>Simulation, uncertainty, validation, technical communication, and disciplined reasoning from computational astrophysics.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section" id="experience">
-            <div class="container">
-                <div class="section-intro">
-                    <p class="eyebrow">Experience</p>
-                    <h2>Applied data science with a systems bent.</h2>
-                    <p>
-                        My work sits at the intersection of modeling, software engineering, and product judgment:
-                        building tools that are accurate, observable, and useful to the people who depend on them.
-                    </p>
-                </div>
-                <div class="feature-grid">
-                    <article class="feature-card feature-card-wide">
-                        <div class="feature-media prove-mark">
-                            <img src="/img/abodemine_logo.jpeg" alt="Abodemine logo">
-                        </div>
-                        <div>
-                            <p class="card-kicker">Professional Work</p>
-                            <h3><a href="/work_experience">Staff Data Scientist and ML practitioner</a></h3>
-                            <p>
-                                Currently Staff Data Scientist at Abodemine, where my work includes matching client
-                                workbook schemas to an internal canonical schema with AI and LLM-assisted workflows.
-                                Previously, I grew from Data Analyst to Senior Data Scientist at Prove, where I worked
-                                on trust, identity, model monitoring, international scoring, and production analytics workflows.
-                            </p>
-                            <a class="text-link" href="/work_experience">Read more about my experience</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section portfolio-section-alt" id="ai-work">
-            <div class="container">
-                <div class="section-intro">
-                    <p class="eyebrow">Current AI Work</p>
-                    <h2>Using LLMs to make messy client data usable.</h2>
-                    <p>
-                        At Abodemine, I work on AI-assisted schema matching: mapping client workbook fields into an
-                        internal canonical schema so heterogeneous data can move through consistent downstream systems.
-                    </p>
-                </div>
-                <div class="ai-work-grid">
-                    <article class="signal-card">
-                        <p class="card-kicker">Problem Space</p>
-                        <h3>Schema matching for real-world workbooks</h3>
-                        <p>
-                            Client workbooks rarely arrive with clean, predictable field names. I help design systems
-                            that infer intent from column names, workbook context, examples, and business rules.
-                        </p>
-                    </article>
-                    <article class="signal-card">
-                        <p class="card-kicker">AI Application</p>
-                        <h3>LLM-assisted canonicalization</h3>
-                        <p>
-                            The work combines prompt design, structured outputs, validation logic, and reviewable
-                            confidence signals so AI suggestions can fit into production data workflows.
-                        </p>
-                    </article>
-                    <article class="signal-card">
-                        <p class="card-kicker">Why It Matters</p>
-                        <h3>Practical AI for data operations</h3>
-                        <p>
-                            This is the kind of AI work that matters in industry: reducing manual mapping burden,
-                            improving consistency, and making complex ingestion workflows easier to scale.
-                        </p>
-                    </article>
-                </div>
-                <p class="section-link">
-                    Older personal projects are still available in the <a href="/projects">project archive</a>.
-                </p>
-            </div>
-        </section>
-
-        <section class="portfolio-section">
-            <div class="container">
-                <div class="feature-grid">
-                    <article class="feature-card feature-card-wide">
-                        <div class="feature-media project-mark">
-                            <img src="/img/icons8-mind-map-100.png" alt="Network graph icon">
-                        </div>
-                        <div>
-                            <p class="card-kicker">Featured Personal Project</p>
-                            <h3><a target="_blank" href="https://sixdegreestojoerogan.com">Six Degrees to Joe Rogan</a></h3>
-                            <p>
-                                I built a Django/Postgres podcast network analysis site that combines RSS ingestion,
-                                LLM guest extraction, entity resolution, graph analytics, interactive search,
-                                recommendations, ML-based future guest predictions, and an automated weekly update
-                                pipeline.
-                            </p>
-                            <a class="text-link" href="/projects">Read the project case study</a>
-                            <a class="text-link external-project-link" target="_blank" href="https://sixdegreestojoerogan.com">Visit the live site</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="portfolio-section" id="research">
-            <div class="container">
-                <div class="feature-grid">
-                    <article class="feature-card feature-card-wide">
-                        <div class="feature-media">
-                            <img src="/img/accreting-wd.jpg" alt="Artist interpretation of an accreting white dwarf">
-                        </div>
-                        <div>
-                            <p class="card-kicker">Research Foundation</p>
-                            <h2><a href="/research">Computational astrophysics, translated into industry data science.</a></h2>
-                            <p>
-                                I earned my PhD at UC Santa Barbara studying white dwarf binaries with theoretical and
-                                computational models. That training still shapes how I approach uncertainty, simulation,
-                                validation, and technical communication.
-                            </p>
-                            <a class="text-link" href="/research">Explore publications and research</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact-band">
-            <div class="container contact-grid">
-                <div>
-                    <p class="eyebrow">Get in Touch</p>
-                    <h2>Interested in data science leadership, ML systems, or applied analytics?</h2>
-                </div>
-                <div class="hero-actions contact-actions">
-                    <a href="/contact" class="btn btn-primary btn-lg">Contact Me</a>
-                    <a href="/resume/jared_brooks_resume.pdf" class="btn btn-default btn-lg">
-                        <i class="fa fa-file-pdf-o fa-fw"></i> Resume
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="portfolio-footer">
-        <div class="container">
-            <ul class="list-inline">
-                <li><a href="/">Home</a></li>
-                <li class="footer-menu-divider">&sdot;</li>
-                <li><a href="/work_experience">Work Experience</a></li>
-                <li class="footer-menu-divider">&sdot;</li>
-                <li><a href="/research">Research</a></li>
-                <li class="footer-menu-divider">&sdot;</li>
-                <li><a href="/projects">Projects</a></li>
-                <li class="footer-menu-divider">&sdot;</li>
-                <li><a href="/personal">Personal</a></li>
-                <li class="footer-menu-divider">&sdot;</li>
-                <li><a href="/contact">Contact</a></li>
-            </ul>
-            <p class="copyright text-muted small">Copyright &copy; Jared Brooks</p>
-        </div>
-    </footer>
-
-    <script src="js/jquery.js"></script>
-    <script src="js/bootstrap.min.js"></script>
+<section class="foundation" id="research">
+  <div class="wrap">
+    <p class="label">Research · UC Santa Barbara</p>
+    <h2>Before fraud models, I modeled stars.</h2>
+    <p>For my PhD, I simulated what happens when one star transfers matter to another. That work led to nine papers on stellar evolution and white dwarfs, six as first author.</p>
+    <a class="more" href="/research/">Browse publications →</a>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">
+  <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
+  <a href="https://github.com/brooksjaredc">GitHub ↗</a>
+  <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
+  <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
+</footer>
 </body>
-
 </html>
