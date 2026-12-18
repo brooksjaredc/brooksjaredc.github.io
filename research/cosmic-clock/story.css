@@ -22,3 +22,49 @@
 @media(max-width:680px) {
   .race { grid-template-columns:1fr; padding:16px; gap:16px }
 }
+.binaries,.observation {
+  display:grid; grid-template-columns:1fr 1fr; gap:16px 30px; align-items:start;
+  font-size:16px; line-height:1.5; color:var(--muted);
+}
+.binaries img,.spectrum {
+  background:radial-gradient(ellipse at top right,#193d52,#101d32 78%);
+}
+.binaries strong,.observation strong,.brightness strong,.spectrum strong {
+  display:block; margin:14px 0 6px; font-size:21px; letter-spacing:-.025em;
+  color:var(--ink); line-height:1.25;
+}
+.binaries figcaption { grid-column:1/-1; font-size:14px; margin:0 }
+.observation { align-items:center }
+.observation figcaption,.brightness figcaption,.spectrum figcaption { margin:0 }
+.story small { display:block; font-size:14px; line-height:1.5; margin-top:16px }
+.brightness,.spectrum { padding:clamp(16px,4vw,32px); border-radius:12px; font-size:16px }
+.brightness { background:#e7eeea }
+.brightness strong,.spectrum strong { margin:0 0 18px }
+.brightness label,.reading { display:flex; justify-content:space-between; gap:8px; align-items:center }
+.brightness input { display:block; width:100%; height:42px; margin:0; accent-color:var(--teal); cursor:pointer }
+.brightness output { font-weight:700; font-variant-numeric:tabular-nums }
+.reading { margin:12px 0 4px }
+.meter { background:#c9d9d5; border-radius:5px; overflow:hidden }
+.meter span { display:block; height:14px; background:var(--teal); border-radius:5px }
+#light-bar { width:25%; background:#a04a20 }
+.spectrum,.spectrum strong { color:white }
+.spectrum a { color:var(--light) }
+.spectrum svg { width:100%; display:block; margin:10px 0 }
+@media(max-width:640px) {
+  .binaries,.observation { grid-template-columns:1fr; gap:20px }
+  .binaries img,.observation img { max-width:400px; margin:auto }
+}
+.ignitions { padding:clamp(12px,3vw,26px); background:#101d32; border-radius:12px }
+.ignitions figcaption { color:#e4ebfc; margin:0 0 20px }
+.ignitions strong { display:block; color:white; font-size:21px; margin-bottom:6px }
+.runs { display:grid; grid-template-columns:repeat(6,1fr); gap:clamp(4px,1vw,12px); text-align:center; color:white; font-size:clamp(13px,2.3vw,17px) }
+.runs span::after {
+  content:""; display:block; width:94%; max-width:78px; aspect-ratio:1; margin:8px auto 4px;
+  border-radius:50%; box-shadow:0 0 14px #84bdff35, inset 0 0 0 1px #c2edff;
+  background:radial-gradient(circle,#fffccd 7%,#ffb545 14%,#ef5522 19%,#914346 26%,#27365e 46%,#466696 62%,#bbebff 70%);
+}
+.runs span:nth-child(6)::after {
+  background:radial-gradient(circle,#263257 29%,#75444b 34%,#ff702c 39%,#ffefa7 43%,#ff8436 47%,#68394e 51%,#466696 61%,#bbebff 70%);
+}
+.runs b { color:#ffdaa0; border-top:1px solid #8fa6be; padding-top:5px }
+.runs b:first-of-type { grid-column:span 5 }
