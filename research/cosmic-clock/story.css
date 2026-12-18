@@ -68,3 +68,7 @@
 }
 .runs b { color:#ffdaa0; border-top:1px solid #8fa6be; padding-top:5px }
 .runs b:first-of-type { grid-column:span 5 }
+.spectrum img { max-width:540px; margin:auto }
+.spectrum figcaption { color:inherit }
+.timeline img { cursor:zoom-in }
+.timeline small { margin-top:6px }

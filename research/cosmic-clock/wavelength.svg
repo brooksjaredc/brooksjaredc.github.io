@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 255">
+  <defs>
+    <path id="wave" d="M0 0 q8 -26 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="currentColor" stroke-width="2.6"/>
+    <pattern id="grid" width="32" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0H32" fill="none" stroke="#65889b" stroke-width="1"/>
+    </pattern>
+    <g id="snapshot">
+      <rect width="256" height="40" fill="url(#grid)" stroke="#65889b" stroke-width=".6"/>
+      <use href="#wave" y="20"/>
+    </g>
+  </defs>
+  <g fill="white" font-family="Arial,sans-serif" font-size="15">
+    <text x="20" y="24">Leaving the galaxy</text>
+    <text x="340" y="24" text-anchor="end" fill="#65ddff">486 nm</text>
+    <use href="#snapshot" transform="translate(20 34)" color="#65ddff"/>
+    <text x="20" y="104">In transit</text>
+    <text x="340" y="104" text-anchor="end" fill="#bcf384">547 nm</text>
+    <use href="#snapshot" transform="translate(20 114) scale(1.125 1)" color="#bcf384"/>
+    <text x="20" y="184">Reaching Earth</text>
+    <text x="340" y="184" text-anchor="end" fill="#ffae71">608 nm</text>
+    <use href="#snapshot" transform="translate(20 194) scale(1.25 1)" color="#ffae71"/>
+  </g>
+</svg>
