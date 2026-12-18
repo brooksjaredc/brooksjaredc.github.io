@@ -114,14 +114,16 @@ figcaption { color: var(--muted); font-size: 16px; line-height: 1.5; margin-top:
 .network figcaption { margin: 0 0 16px; color: #e3f3f2 }
 .network figcaption strong { display:block; font-size:clamp(20px,3vw,25px); line-height:1.25; color:white; margin-bottom:10px }
 .network input { width: 20px; height: 20px; vertical-align: middle; margin: 0; accent-color: var(--light) }
-.network label { display:inline-block; vertical-align:middle; width:calc(100% - 30px); padding-left:6px; cursor:pointer; font-size:16px; line-height:1.4; font-weight:600 }
+.network > label { display:inline-block; vertical-align:middle; width:calc(100% - 30px); padding-left:6px; cursor:pointer; font-size:16px; line-height:1.4; font-weight:600 }
 .connections { display:grid; position:relative; grid-template-columns:repeat(6,1fr); grid-template-rows:80fr 140fr 80fr; height:clamp(310px,48vw,360px); align-items:center; margin:14px 0 }
 .connections svg { position:absolute; inset:0; width:100%; height:100% }
 .connections path { fill:none; stroke:#93acb0; stroke-width:2; vector-effect:non-scaling-stroke }
-.connections div { position:relative; grid-column:span 2; margin:auto; width:94%; max-width:156px; text-align:center; padding:10px 0; font-size:clamp(13px,2.6vw,18px); font-weight:600; line-height:1.2 }
+.connections > :is(div,label) { position:relative; grid-column:span 2; margin:auto; width:94%; max-width:156px; text-align:center; padding:10px 0; font-size:clamp(13px,2.6vw,18px); font-weight:600; line-height:1.2 }
 .connections span { display:block; font:600 clamp(10px,1.6vw,12px) ui-monospace,monospace; text-transform:uppercase; letter-spacing:.08em; margin-bottom:4px }
 .connections .show { grid-row:2; border-radius:8px; background:#d4f5e9; color:var(--ink) }
 .connections .guest { background:#402f24; color:#ffdaa6; border:1px solid #ffc785; border-radius:32px; max-width:132px }
+.connections label { cursor:pointer; text-underline-offset:3px }
+.connections label:hover { background:#644835 }
 .connections .separate:first-of-type { grid-column:1 / 3 }
 .connections .separate + .separate { grid-column:5 / 7 }
 .connections .merged { grid-column:3 / 5 }
