@@ -16,11 +16,14 @@ class Page(HTMLParser):
         self.duplicates = set()
         self.canonicals = []
         self.links = []
+        self.papers = {}
         self.feed(path.read_text(encoding="utf-8"))
         self.close()
 
     def handle_starttag(self, tag, attrs):
         attributes = dict(attrs)
+        if tag == "details" and "data-paper" in attributes:
+            self.papers[attributes["data-paper"]] = int(attributes["data-pages"])
         if tag == "link" and attributes.get("rel") == "canonical":
             self.canonicals.append(attributes.get("href"))
         for name, value in attrs:
@@ -60,6 +63,12 @@ def check(root):
             if page.canonicals != [canonical]:
                 print(f"{name}: expected one canonical URL matching {canonical}")
                 errors += 1
+        # The gallery and full-screen reader construct these URLs on demand.
+        for paper, count in page.papers.items():
+            assets = [f"figures/{paper}-thumb.png"]
+            for n in range(1, count + 1):
+                assets.extend([f"papers/{paper}/page{n}.jpg", f"papers/{paper}/read{n}.webp"])
+            page.links.extend(("reader", asset) for asset in assets)
         for line, link in page.links:
             url = urlsplit(urljoin("/" + name, link))
             if url.scheme or url.netloc:

@@ -14,6 +14,8 @@
   <meta property="og:image:alt" content="Jared Brooks">
   <link rel="icon" href="/img/jb.png">
   <link rel="stylesheet" href="/css/portfolio.css">
+  <link rel="stylesheet" href="/research/atlas.css">
+  <script src="/research/atlas.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -34,84 +36,263 @@
   <h1>What happens when one star feeds another?</h1>
   <p class="intro">A white dwarf is the dense core left behind when a star like the Sun dies. In a close pair of stars, a white dwarf can pull gas from its companion. For my PhD, I studied how that exchange can lead to an explosion, a collapse or a long life together.</p>
 
+  <section class="atlas" aria-labelledby="atlas-title" hidden>
+    <div class="atlas-head">
+      <h2 id="atlas-title">Nine plots, nine papers</h2>
+      <div class="steps">
+        <button type="button" data-step="-1" aria-label="Previous figure">←</button>
+        <span class="counter" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next figure">→</button>
+      </div>
+    </div>
+    <div class="spotlight"></div>
+    <div class="strip" role="group" aria-label="Select a plot"></div>
+  </section>
+
   <h2>How to follow a star for millions of years</h2>
   <p>In one system we studied, a hot subdwarf and its compact companion orbit each other every 44 minutes. Our telescopes could capture several orbits in a single night, but we wanted to know when the stars would start exchanging gas.</p>
   <p>I built models of the visible star with Modules for Experiments in Stellar Astrophysics (MESA) and compared them with measurements from telescopes. Our best-fitting model suggested that the stars would come into contact in about 18 million years, by which time an orbit would take just five minutes.</p>
   <p><a href="#myCarousel-kupfer2017">Read about the 44-minute binary</a></p>
 
-  <h2>Research and teaching</h2>
-  <p>I started out studying oscillations in the Sun with Edward Rhodes at USC. At UC Santa Barbara, I worked with Lars Bildsten on stellar evolution and earned my PhD in 2017. I also taught at the MESA Summer School, helping graduate students and postdoctoral researchers run their own stellar models.</p>
-  <p><a href="/projects/#kipp">Watch my visualization of a Sun-like star evolving</a></p>
-
   <section id="publications">
     <h2>Publications</h2>
-    <p>I wrote six papers as first author and contributed to three others. Select a question for the findings and a link to the paper’s abstract.</p>
+    <p>I wrote six papers as first author and contributed to three others. Open a question to explore the plot, read the technical summary or browse the manuscript.</p>
 
-    <details id="myCarousel-wd-merger">
+    <details id="myCarousel-wd-merger" data-paper="wd-merger" data-pages="12" data-page="9" data-title="An explosion that fades in days">
       <summary>Why do some bright stellar explosions fade so quickly?</summary>
       <p class="label">2017 · First author · The Astrophysical Journal</p>
-      <p>We modeled the aftermath of two white dwarfs merging. A compact core surrounded by an enormous, thin envelope could explain some unusually bright explosions that fade in about a week.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...850..127B/abstract">Fast and Luminous Transients from the Explosions of Long Lived Massive White Dwarf Merger Remnants</a></p>
+      <p>I led a study of the aftermath of two white dwarfs merging. A compact core surrounded by an enormous, thin envelope could explain some unusually bright explosions that fade in about a week.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/wd-merger.png" aria-label="Enlarge plot for An explosion that fades in days">
+          <img loading="lazy" src="figures/wd-merger.png" alt="Three sets of light curves show brighter peaks and faster fading as explosion energy increases.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1710.09464#page=9">Brooks et al. 2017 · Figure 9</a>
+          <p>Read left to right in days after the explosion. Higher curves mean brighter light, and each line style represents a different color band. From top to bottom, more energetic explosions reach brighter peaks and fade sooner.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>We modeled explosions in a magnesium–carbon envelope with one fifth of the Sun’s mass. The thin curves in the middle panel show how adding radioactive nickel prolongs the light emission.</p>
+        <p><a href="https://arxiv.org/pdf/1710.09464#page=9">Original caption on page 9 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...850..127B/abstract">Fast and Luminous Transients from the Explosions of Long Lived Massive White Dwarf Merger Remnants</a></p>
     </details>
 
-    <details id="myCarousel-kupfer2017">
+    <details id="myCarousel-kupfer2017" data-paper="kupfer2017" data-pages="13" data-page="11" data-title="Which model fits the star?">
       <summary>When will two stars in a 44-minute orbit touch?</summary>
       <p class="label">2017 · Co-author · The Astrophysical Journal</p>
       <p>I modeled the visible star in this closely orbiting pair to estimate its mass and predict when it will begin transferring gas to its companion.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...851...28K/abstract">The OmegaWhite survey for short-period variable stars - V. Discovery of an ultracompact hot subdwarf binary with a compact companion in a 44 minute orbit</a></p>
+      <figure class="plot">
+        <a class="expand" href="figures/kupfer2017.png" aria-label="Enlarge plot for Which model fits the star?">
+          <img loading="lazy" src="figures/kupfer2017.png" alt="Stellar evolution tracks cross the measured temperature and surface gravity range for OW J0741.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1710.07287#page=11">Kupfer et al. 2017 · Figure 7</a>
+          <p>Each curve traces a model star as its temperature and surface gravity change. Hotter stars lie farther left, and stronger gravity lies lower down. The dotted red box marks the measured range for the visible star, and several models pass through it.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>The 0.320 solar mass model spends about 220,000 years in the observed range. The study also used constraints from the binary orbit to distinguish between models.</p>
+        <p><a href="https://arxiv.org/pdf/1710.07287#page=11">Original caption on page 11 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...851...28K/abstract">The OmegaWhite survey for short-period variable stars - V. Discovery of an ultracompact hot subdwarf binary with a compact companion in a 44 minute orbit</a></p>
     </details>
 
-    <details id="myCarousel-hd-49798">
+    <details id="myCarousel-hd-49798" data-paper="hd-49798" data-pages="6" data-page="5" data-title="Where does the missing gas go?">
       <summary>What is the unseen companion in HD 49798?</summary>
       <p class="label">2017 · First author · The Astrophysical Journal</p>
-      <p>An X-ray pulse every 13 seconds offered a clue about an unseen companion. We reconstructed the pair’s history to investigate whether the companion could be a white dwarf or a neutron star.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...847...78B/abstract">HD 49798: Its History of Binary Interaction and Future Evolution</a></p>
+      <p>An X-ray pulse every 13 seconds offered a clue about an unseen companion. I worked with my collaborators to reconstruct the pair’s history to investigate whether the companion could be a white dwarf or a neutron star.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/hd-49798.png" aria-label="Enlarge plot for Where does the missing gas go?">
+          <img loading="lazy" src="figures/hd-49798.png" alt="The modeled helium donor loses mass faster than its white dwarf companion can retain it.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1708.06798#page=5">Brooks et al. 2017 · Figure 4</a>
+          <p>If the unseen companion is a white dwarf, follow its growing mass from left to right. The dotted curve shows how fast the helium star gives up gas, while the solid curve shows how fast the white dwarf gains it. The gap shows how much gas escapes the binary per year.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>In the oxygen–neon white dwarf scenario, the companion gains mass near the upper limit for steady helium burning. Carbon flashes briefly interrupt that growth, but the model predicts eventual collapse to a neutron star.</p>
+        <p><a href="https://arxiv.org/pdf/1708.06798#page=5">Original caption on page 5 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...847...78B/abstract">HD 49798: Its History of Binary Interaction and Future Evolution</a></p>
     </details>
 
-    <details id="myCarousel-aic">
+    <details id="myCarousel-aic" data-paper="aic" data-pages="9" data-page="7" data-title="The first steps toward collapse">
       <summary>How can a white dwarf become a neutron star?</summary>
       <p class="label">2017 · First author · The Astrophysical Journal</p>
-      <p>We followed oxygen–neon white dwarfs as they gained mass from helium stars and calculated what their interiors would look like just before collapsing into neutron stars.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...843..151B/abstract">Accretion-Induced Collapse From Helium Star + White Dwarf Binaries</a></p>
+      <p>I modeled the evolution of oxygen–neon white dwarfs as they gained mass from helium stars and calculated what their interiors would look like just before collapsing into neutron stars.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/aic.png" aria-label="Enlarge plot for The first steps toward collapse">
+          <img loading="lazy" src="figures/aic.png" alt="Three core temperature tracks converge near the magnesium electron-capture threshold.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1706.03843#page=7">Brooks et al. 2017 · Figure 8</a>
+          <p>Follow the three black tracks to the right as each white dwarf’s core grows denser. Even though the stars start with different masses, their central temperatures converge by the first red dashed line, where magnesium nuclei begin capturing electrons.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>In the oxygen–neon models, neutrino cooling during compression largely erases differences in core temperature before electron captures on magnesium-24 begin. These captures are an early step toward collapse.</p>
+        <p><a href="https://arxiv.org/pdf/1706.03843#page=7">Original caption on page 7 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...843..151B/abstract">Accretion-Induced Collapse From Helium Star + White Dwarf Binaries</a></p>
     </details>
 
-    <details id="myCarousel-kupfer2016">
+    <details id="myCarousel-kupfer2016" data-paper="kupfer2016" data-pages="9" data-page="7" data-title="A race between two clocks">
       <summary>What lies ahead for a binary in an 87-minute orbit?</summary>
       <p class="label">2017 · Co-author · The Astrophysical Journal</p>
       <p>I simulated the future of an observed pair in which a hot star and a white dwarf circle each other every 87 minutes.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...835..131K/abstract">PTF1 J082340.04+081936.5: A hot subdwarf B star with a low mass white dwarf companion in an 87 minute orbit</a></p>
+      <figure class="plot">
+        <a class="expand" href="figures/kupfer2016.png" aria-label="Enlarge plot for A race between two clocks">
+          <img loading="lazy" src="figures/kupfer2016.png" alt="Predicted ages at observation and contact compared with helium burning lifetimes for different starting orbits.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1612.02019#page=7">Kupfer et al. 2017 · Figure 7</a>
+          <p>Choose an orbital period along the bottom for the moment the stars emerged from a shared envelope of gas. Read upward to find when the orbit matches the observed 87 minutes (blue) and when gas transfer begins (red). The two horizontal lines mark the ends of helium burning in the core and in a surrounding shell.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>In these models, an initial period longer than about 106 minutes delays contact until after helium burning ends. For shorter initial periods, the subdwarf can still be burning helium when it starts transferring mass.</p>
+        <p><a href="https://arxiv.org/pdf/1612.02019#page=7">Original caption on page 7 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...835..131K/abstract">PTF1 J082340.04+081936.5: A hot subdwarf B star with a low mass white dwarf companion in an 87 minute orbit</a></p>
     </details>
 
-    <details id="myCarousel-hybrid-wd">
+    <details id="myCarousel-hybrid-wd" data-paper="hybrid-wd" data-pages="6" data-page="4" data-title="A boundary dissolves">
       <summary>Can a white dwarf keep its core and mantle separate?</summary>
       <p class="label">2017 · First author · The Astrophysical Journal Letters</p>
-      <p>We found that material mixes across the boundary between the core and mantle of a hybrid white dwarf. This changes where carbon is available to fuel an explosion.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...834L...9B/abstract">Convection Destroys the Core/Mantle Structure in Hybrid C/O/Ne White Dwarfs</a></p>
+      <p>My collaborators and I found that material mixes across the boundary between the core and mantle of a hybrid white dwarf. This changes where carbon is available to fuel an explosion.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/hybrid-wd.png" aria-label="Enlarge plot for A boundary dissolves">
+          <img loading="lazy" src="figures/hybrid-wd.png" alt="Carbon abundance and temperature profiles flatten as a hybrid white dwarf cools and its layers mix.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1611.03061#page=4">Brooks et al. 2017 · Figure 4</a>
+          <p>Start at the center of the star on the left and move outward. Each color is a snapshot as the star cools, from gray to purple. As temperatures even out in the lower panel, the steep boundary between carbon-rich and carbon-poor layers in the upper panel softens.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>In this simulation the initial carbon–oxygen core contains 0.4 solar masses. Convection mixes carbon outward into the surrounding mantle, reducing the carbon available at the center for ignition.</p>
+        <p><a href="https://arxiv.org/pdf/1611.03061#page=4">Original caption on page 4 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2017ApJ...834L...9B/abstract">Convection Destroys the Core/Mantle Structure in Hybrid C/O/Ne White Dwarfs</a></p>
     </details>
 
-    <details id="myCarousel-carbon-shell">
+    <details id="myCarousel-carbon-shell" data-paper="carbon-shell" data-pages="9" data-page="7" data-title="The flicker of a feeding star">
       <summary>Where does carbon ignite in a growing white dwarf?</summary>
       <p class="label">2016 · First author · The Astrophysical Journal</p>
-      <p>We studied how the mass of a helium donor changes where carbon ignites in its companion. Ignition near the surface can prevent the central explosion expected in one proposed route to a Type Ia supernova.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...821...28B/abstract">Carbon Shell or Core Ignitions in White Dwarfs Accreting from Helium Stars</a></p>
+      <p>I studied how the mass of a helium donor changes where carbon ignites in its companion. Ignition near the surface can prevent the central explosion expected in one proposed route to a Type Ia supernova.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/carbon-shell.png" aria-label="Enlarge plot for The flicker of a feeding star">
+          <img loading="lazy" src="figures/carbon-shell.png" alt="Six white dwarf tracks plot luminosity against surface temperature, with red dots marking the end of strong winds.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1602.05586#page=7">Brooks et al. 2016 · Figure 12</a>
+          <p>Each color follows a white dwarf fed by a companion of a different mass. Brighter stars sit higher, and hotter stars sit farther left. The broad bands trace repeated swings in brightness as helium burning becomes unstable.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>Red dots mark the end of the dense wind phase. Models with donors of 1.3 or 1.4 solar masses develop helium flashes strong enough to eject material, while those with 1.5 or 1.6 solar masses show milder oscillations.</p>
+        <p><a href="https://arxiv.org/pdf/1602.05586#page=7">Original caption on page 7 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2016ApJ...821...28B/abstract">Carbon Shell or Core Ignitions in White Dwarfs Accreting from Helium Stars</a></p>
     </details>
 
-    <details id="myCarousel-amcvn">
+    <details id="myCarousel-amcvn" data-paper="amcvn" data-pages="9" data-page="6" data-title="Inside a helium flash">
       <summary>Can a star survive a helium explosion?</summary>
       <p class="label">2015 · First author · The Astrophysical Journal</p>
-      <p>We modeled how helium builds up on a white dwarf and can explode without destroying the star. A surviving pair can continue exchanging gas in a very tight orbit.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2015ApJ...807...74B/abstract">AM Canum Venaticorum Progenitors with Helium Star Donors and the Resultant Explosions</a></p>
+      <p>I modeled how helium builds up on a white dwarf and can explode without destroying the star. A surviving pair can continue exchanging gas in a very tight orbit.</p>
+      <figure class="plot">
+        <a class="expand" href="figures/amcvn.png" aria-label="Enlarge plot for Inside a helium flash">
+          <img loading="lazy" src="figures/amcvn.png" alt="Temperature peaks shift toward lower densities during a simulated helium shell flash.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1505.05918#page=6">Brooks et al. 2015 · Figure 8</a>
+          <p>Each curve is a snapshot of the white dwarf, with denser material to the right and hotter material higher up. The black dots mark the base of the helium layer. During the flash, the hottest part of the layer shifts toward lower densities as the gas expands.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>In this simulation, a helium shell of about 0.044 solar masses ignites on a carbon–oxygen white dwarf of one solar mass. Convection carries energy through the expanding shell, and this particular flash never reaches the regime of dynamical burning.</p>
+        <p><a href="https://arxiv.org/pdf/1505.05918#page=6">Original caption on page 6 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2015ApJ...807...74B/abstract">AM Canum Venaticorum Progenitors with Helium Star Donors and the Resultant Explosions</a></p>
     </details>
 
     <a name="slider carousel-bounding-box"></a>
-    <details id="myCarousel-wolf2013">
+    <details id="myCarousel-wolf2013" data-paper="wolf2013" data-pages="12" data-page="3" data-title="Steady burning or sudden bursts?">
       <summary>When does hydrogen burn steadily on a white dwarf?</summary>
       <p class="label">2013 · Co-author · The Astrophysical Journal</p>
       <p>I contributed simulations to a study of when hydrogen burns steadily on a white dwarf and when it builds up between repeated eruptions.</p>
-      <p><a href="https://ui.adsabs.harvard.edu/abs/2013ApJ...777..136W/abstract">Hydrogen Burning on Accreting White Dwarfs: Stability, Recurrent Novae, and the Post-nova Supersoft Phase</a></p>
+      <figure class="plot">
+        <a class="expand" href="figures/wolf2013.png" aria-label="Enlarge plot for Steady burning or sudden bursts?">
+          <img loading="lazy" src="figures/wolf2013.png" alt="Steady hydrogen burning occupies a rising band of accretion rates above the recurrent nova region.">
+          <span aria-hidden="true">⤢ Enlarge</span>
+        </a>
+        <figcaption>
+          <a class="credit" href="https://arxiv.org/pdf/1309.3375#page=3">Wolf et al. 2013 · Figure 1</a>
+          <p>Pick a white dwarf mass along the bottom and move upward as gas arrives faster. Between the red curves, the star burns hydrogen as quickly as it arrives. Below that band, hydrogen builds up and ignites in bursts, with the dashed curves showing years between eruptions.</p>
+          <button type="button" class="browse" hidden>Browse manuscript</button>
+        </figcaption>
+      </figure>
+      <details class="technical">
+        <summary>Technical summary</summary>
+        <p>The steady burning range shifts to higher accretion rates for more massive white dwarfs. Above the upper boundary, burning can remain stable but cannot consume all the incoming fuel, so the envelope expands.</p>
+        <p><a href="https://arxiv.org/pdf/1309.3375#page=3">Original caption on page 3 (PDF)</a></p>
+      </details>
+      <p class="citation"><a href="https://ui.adsabs.harvard.edu/abs/2013ApJ...777..136W/abstract">Hydrogen Burning on Accreting White Dwarfs: Stability, Recurrent Novae, and the Post-nova Supersoft Phase</a></p>
     </details>
   </section>
+
+  <h2>Research and teaching</h2>
+  <p>I started out studying oscillations in the Sun with Edward Rhodes at USC. At UC Santa Barbara, I worked with Lars Bildsten on stellar evolution and earned my PhD in 2017. I also taught at the MESA Summer School, helping graduate students and postdoctoral researchers run their own stellar models.</p>
 </article>
+<dialog id="reader" aria-labelledby="reader-title">
+  <div class="reader-head">
+    <h2 id="reader-title"></h2>
+    <a class="pdf-link">Open PDF ↗</a>
+    <button type="button" class="close" autofocus aria-label="Close viewer">✕</button>
+  </div>
+  <div class="viewport" tabindex="0" aria-label="Zoomable image. Scroll to pan when enlarged.">
+    <img draggable="false" alt="">
+  </div>
+  <div class="tools">
+    <div class="steps">
+      <button type="button" data-step="-1" aria-label="Previous">←</button>
+      <span class="counter" aria-live="polite"></span>
+      <button type="button" data-step="1" aria-label="Next">→</button>
+    </div>
+    <div class="steps">
+      <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+      <button type="button" data-zoom="0" aria-label="Reset zoom">Fit</button>
+      <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+    </div>
+  </div>
+  <div class="strip" role="group" aria-label="Viewer thumbnails"></div>
+</dialog>
 </main>
 <footer id="contact" class="wrap foot">
   <a href="mailto:brooksjaredc@gmail.com">brooksjaredc@gmail.com</a>
@@ -119,14 +300,5 @@
   <a href="https://www.linkedin.com/in/brooksjaredc">LinkedIn ↗</a>
   <a href="/resume/jared_brooks_resume.pdf">Résumé (PDF)</a>
 </footer>
-<script>
-  // Open a paper when following a bookmark from the original carousel page.
-  function revealPublication() {
-    const paper = document.getElementById(location.hash.slice(1));
-    if (paper?.matches('#publications details')) paper.open = true;
-  }
-  window.addEventListener('hashchange', revealPublication);
-  revealPublication();
-</script>
 </body>
 </html>
