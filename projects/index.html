@@ -33,35 +33,33 @@
     <p class="label">Independent projects</p>
     <h1>Mapping the podcast universe</h1>
     <p class="intro">How many introductions separate your favorite podcast host from Joe Rogan? I built Six Degrees to Joe Rogan to trace those connections through guest appearances.</p>
-    <p>The original app is offline. Try merging two guest names below to see how the shortest path between shows changes.</p>
+    <p>The original app is offline. This example uses three fictional podcasts to show how a single name match can change the connections between shows.</p>
 
     <figure class="network">
-      <figcaption class="label">Fictional network · Three podcasts</figcaption>
+      <figcaption>
+        <strong>How are Space Explained and Tech Explained connected?</strong>
+        Each line means a person appeared as a guest on that podcast. Follow the thicker lines to see the shortest path between the two shows.
+      </figcaption>
       <input id="aliases" type="checkbox" aria-controls="path-result">
-      <label for="aliases">Merge Sam Lee and S. Lee</label>
-      <svg viewBox="0 0 420 252" aria-hidden="true">
-        <path class="detour" d="M64 106 V184 L210 226 L356 184 V106"/>
-        <g class="separate">
-          <path d="M64 106 L126 48 M356 106 L294 48"/>
-          <circle cx="126" cy="48" r="8"/><text x="126" y="27">Sam Lee</text>
-          <circle cx="294" cy="48" r="8"/><text x="294" y="27">S. Lee</text>
-        </g>
-        <g class="merged">
-          <path class="shortcut" d="M64 106 L210 48 L356 106"/>
-          <circle cx="210" cy="48" r="8"/><text x="210" y="27">Sam Lee</text>
-        </g>
-        <rect x="6" y="85" width="116" height="42" rx="8"/>
-        <text x="64" y="112">Orbit</text>
-        <rect x="298" y="85" width="116" height="42" rx="8"/>
-        <text x="356" y="112">Signal</text>
-        <rect x="150" y="205" width="120" height="42" rx="8"/>
-        <text x="210" y="232">Field Notes</text>
-        <circle cx="64" cy="184" r="8"/><text x="106" y="174">Maya</text>
-        <circle cx="356" cy="184" r="8"/><text x="316" y="174">Alex</text>
-      </svg>
+      <label for="aliases">Treat Sam Lee and S. Lee as the same guest</label>
+      <div class="connections" aria-hidden="true">
+        <svg viewBox="0 0 600 300" preserveAspectRatio="none">
+          <path class="separate" d="M100 40 V150 M500 40 V150"/>
+          <path class="merged shortcut" d="M100 150 L300 40 L500 150"/>
+          <path class="detour" d="M100 150 L200 260 L300 150 L400 260 L500 150"/>
+        </svg>
+        <div class="guest separate"><span>Guest</span>Sam Lee</div>
+        <div class="guest separate"><span>Guest</span>S. Lee</div>
+        <div class="guest merged"><span>Guest</span>Sam Lee</div>
+        <div class="show"><span>Podcast</span>Space<br>Explained</div>
+        <div class="show"><span>Podcast</span>Science<br>Over Coffee</div>
+        <div class="show"><span>Podcast</span>Tech<br>Explained</div>
+        <div class="guest"><span>Guest</span>Maya Patel</div>
+        <div class="guest"><span>Guest</span>Alex Chen</div>
+      </div>
       <div class="route" id="path-result" aria-live="polite">
-        <span class="separate"><strong>Four links.</strong> Orbit connects to Signal through Maya, Field Notes and Alex. The graph treats Sam Lee and S. Lee as different people.</span>
-        <span class="merged"><strong>Two links.</strong> Orbit and Signal now share Sam Lee. If the names belong to different people, this shortcut is a false connection.</span>
+        <span class="separate"><strong>Four guest appearances.</strong> Maya Patel appeared on Space Explained and Science Over Coffee. Alex Chen appeared on Science Over Coffee and Tech Explained. The middle podcast connects the two shows.</span>
+        <span class="merged"><strong>Two guest appearances.</strong> If Sam Lee and S. Lee are the same person, Sam was a guest on both Space Explained and Tech Explained. If they’re different people, this shortcut is a mistake.</span>
       </div>
     </figure>
 
